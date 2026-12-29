@@ -1315,12 +1315,12 @@ html,body,.screen{max-width:100vw;overflow-x:hidden}
   animation: wfSoftDrift 14s ease-in-out infinite alternate;
 }
 @keyframes wfRainScroll {
-  0% { transform: translate(0, -10%); }
-  100% { transform: translate(-6%, 10%); }
+  0% { transform: translate3d(0, -10%, 0); }
+  100% { transform: translate3d(-6%, 10%, 0); }
 }
 @keyframes wfSoftDrift {
-  0% { transform: translate(-2%, -1%) scale(1.04); }
-  100% { transform: translate(2%, 1%) scale(1.06); }
+  0% { transform: translate3d(-2%, -1%, 0) scale(1.04); }
+  100% { transform: translate3d(2%, 1%, 0) scale(1.06); }
 }
 
 .wf-tint {

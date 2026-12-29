@@ -1852,7 +1852,10 @@ function openBattle(stageId, stageNum = null) {
     loadPropSheetFrames("./assets/props/liftable-5x2.png"),
     loadPropSheetFrames("./assets/props/heavy-5x2.png"),
   ]).then(() => { if (root.querySelector("#tac-iso-board")) renderMap(); });
-  activeWeatherId = turnNum === 1 && currentStageNum <= 1 ? "clear" : (typeof window !== "undefined" && !window.__dsfFirstBattleDone ? (window.__dsfFirstBattleDone = true, "clear") : pickRandomWeatherId(lastWeatherId));
+  const isLocalPreview = typeof location !== "undefined" && (location.hostname === "127.0.0.1" || location.hostname === "localhost");
+  activeWeatherId = isLocalPreview
+    ? pickRandomWeatherId("clear")
+    : (turnNum === 1 && currentStageNum <= 1 ? "clear" : (typeof window !== "undefined" && !window.__dsfFirstBattleDone ? (window.__dsfFirstBattleDone = true, "clear") : pickRandomWeatherId(lastWeatherId)));
   lastWeatherId = activeWeatherId;
   timeOfDay = currentStageNum <= 1 ? "day" : (Math.random() < 0.5 ? "night" : "day");
   if (timeOfDay === "night") {
