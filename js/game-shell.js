@@ -45,7 +45,7 @@ function getPropCoverBonus(unit) {
 }
 
 function getEnemyVisibilityAlpha(enemy) {
-  if (!enemy || enemy.side !== "enemy") return 1;
+  if (!enemy || enemy.side !== "enemy" || gameMode === "pvp") return 1;
   const allies = units.filter((u) => u.side === "player" && u.hp > 0);
   if (!allies.length) return 1;
   let best = 0;
@@ -2040,6 +2040,7 @@ function computeHighlightsForSelected() {
 
   if (!u.moved) {
     const blocked = new Set(units.filter((o) => (o.hp > 0 || o.side === "player") && o.id !== u.id).map((o) => `${o.r},${o.c}`));
+    for (const p of stageProps) blocked.add(`${p.r},${p.c}`);
     reachableMap = computeReachableTiles(grid, u.r, u.c, u.moveRange, u.moveType, blocked);
   }
 
@@ -3156,7 +3157,7 @@ function renderMap() {
             const eMax = Math.max(1, eUnits.reduce((s, x) => s + Math.max(1, x.maxHp), 0));
             const ePct = Math.round((eHp / eMax) * 100);
             return `
-              <div style="min-width:146px;padding:7px 14px;background:url('./assets/ui/frames/bar-dark.png') center / 100% 100% no-repeat;border:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.65));">
+              <div style="min-width:114px;padding:5px 10px;background:url('./assets/ui/frames/bar-dark.png') center / 100% 100% no-repeat;border:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.65));">
                 <div style="display:flex;justify-content:space-between;font-size:10px;font-weight:900;color:#fecaca;margin-bottom:3px;">
                   <span>😈 ${esc(enemyLeaderName)}</span><span>${eHp} / ${eMax}</span>
                 </div>
