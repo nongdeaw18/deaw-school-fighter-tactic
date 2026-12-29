@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="./assets/branding/game-logo.png" />
     <title>นักสู้โรงเรียนเดียว Tactic | Deaw School Fighter Tactic</title>
     <link rel="stylesheet" href="style.css?v=20261229f" />
-    <link rel="stylesheet" href="weather-overlay.css?v=20261229e" />
+    <link rel="stylesheet" href="weather-overlay.css?v=20261229g" />
     <style>
       * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
       html, body {
@@ -468,7 +468,7 @@
 
       /* Bottom-Right: Winged Wooden Banner (ui-banner-wings.webp) */
       .tac-hud-unit-bl {
-        position: absolute; right: 8px; bottom: 8px; left: auto; z-index: 30;
+        position: absolute; right: 8px; bottom: 8px; left: auto; z-index: 55;
         display: flex; align-items: center; gap: 8px;
         background: rgba(15, 23, 42, 0.88);
         color: #fef3c7; border: 1.5px solid rgba(250, 204, 21, 0.5); border-radius: 10px;
@@ -667,7 +667,7 @@
       .tac-btn-skill:active, .tac-btn-item:active, .tac-btn-endturn:active, .tac-pet-btn:active { transform: scale(0.95); }
       .tac-btn-skill:disabled, .tac-btn-item:disabled, .tac-btn-endturn:disabled, .tac-pet-btn:disabled { opacity: 0.6; filter: grayscale(0.5); }
       .tac-pet-btn {
-        position: absolute; right: 12px; bottom: 112px; z-index: 31;
+        position: absolute; right: 12px; bottom: 112px; z-index: 56;
         min-width: 124px; height: 42px; border: none; border-radius: 6px; padding: 0;
         background: url("./assets/ui/btn20/pet.png") center / contain no-repeat !important;
         color: transparent; text-shadow: none; font-weight: 900; font-size: 12px; line-height: 1;
@@ -1099,7 +1099,12 @@
         }
       }
 
-      /* Mobile Landscape (short viewport height <= 520px) — FULL SCREEN edge-to-edge on Chrome Mobile */
+      /* Keep ALL battle HUD menus, buttons, and status bars strictly ABOVE foreground layer */
+      .tac-hud-topleft,
+      .tac-hud-topright,
+      .tac-hud-bottomright,
+      .tac-guard-chip,
+      .weather-badge-pill { z-index: 60 !important; }
       @media (max-height: 520px) {
         .vp-outer { padding: 0; align-items: stretch; justify-content: stretch; }
         .vp-16x9 {
