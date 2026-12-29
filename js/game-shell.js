@@ -30,6 +30,75 @@ import {
   buildWeatherOverlayHtml,
   attachFlashlightTracking,
 } from "./modes/weather-fx.js?v=20261229b";
+import { generateStageProps, SCHOOL_PROPS_REGISTRY, getAdjacentLiftableProp, getThrowRange } from "./modes/school-props.js?v=20261229c";
+
+let timeOfDay = "day"; // "day" | "night"
+const VISION_RADIUS_BY_CLASS = { archer: 4.0, mage: 3.2, fighter: 2.8, tank: 2.4 };
+function getPropCoverBonus(unit) {
+  if (!unit || !stageProps.length) return 0;
+  let bonus = 0;
+  for (const p of stageProps) {
+    const d = Math.abs(p.r - unit.r) + Math.abs(p.c - unit.c);
+    if (d <= 1) bonus = Math.max(bonus, p.liftable ? 1 : 3);
+  }
+  return bonus;
+}
+
+function getEnemyVisibilityAlpha(enemy) {
+  if (!enemy || enemy.side !== "enemy") return 1;
+  const allies = units.filter((u) => u.side === "player" && u.hp > 0);
+  if (!allies.length) return 1;
+  let best = 0;
+  for (const a of allies) {
+    const d = Math.hypot(enemy.r - a.r, enemy.c - a.c);
+    const vr = VISION_RADIUS_BY_CLASS[a.classId] || 2.8;
+    if (d <= vr * 0.78) return 1;
+    if (d <= vr) best = Math.max(best, 0.55);
+  }
+  return best;
+}
+
+let stageProps = [];
+const propFramesCache = new Map();
+async function loadPropSheetFrames(sheetUrl) {
+  if (propFramesCache.has(sheetUrl)) return propFramesCache.get(sheetUrl);
+  const frames = await new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => {
+      try {
+        const cw = Math.floor(img.naturalWidth / 5);
+        const ch = Math.floor(img.naturalHeight / 2);
+        const out = [];
+        for (let r = 0; r < 2; r++) {
+          for (let c = 0; c < 5; c++) {
+            const cv = document.createElement("canvas");
+            cv.width = cw; cv.height = ch;
+            const ctx = cv.getContext("2d", { willReadFrequently: true });
+            ctx.drawImage(img, c * cw, r * ch, cw, ch, 0, 0, cw, ch);
+            const id = ctx.getImageData(0, 0, cw, ch);
+            const d = id.data;
+            for (let i = 0; i < d.length; i += 4) {
+              if (d[i] > 235 && d[i + 1] > 235 && d[i + 2] > 235) d[i + 3] = 0;
+            }
+            ctx.putImageData(id, 0, 0);
+            out.push(cv.toDataURL("image/png"));
+          }
+        }
+        resolve(out);
+      } catch { resolve([]); }
+    };
+    img.onerror = () => resolve([]);
+    img.src = sheetUrl;
+  });
+  propFramesCache.set(sheetUrl, frames);
+  return frames;
+}
+function getPropSpriteIdx(prop) {
+  const sameGroup = SCHOOL_PROPS_REGISTRY.filter((p) => p.liftable === prop.liftable);
+  const idx = sameGroup.findIndex((p) => p.id === prop.id);
+  return idx >= 0 ? idx : 0;
+}
 
 const GAME_VERSION = "Ver. 1.0 Beta";
 const verBadgeHtml = () => `<div class="game-ver-badge">${GAME_VERSION}</div>`;
@@ -334,7 +403,10 @@ const PROFILE_KEY = "tb-tactical-profile-v1";
 
 let cfg = null;
 let profile = loadProfile();
-let playerName = profile.name || "ผู้บัญชาการ";
+const THAI_NICKNAMES = ["กอล์ฟ", "เบิร์ด", "ต้นกล้า", "ปาล์ม", "ฟลุ๊ค", "เจมส์", "นัท", "อาร์ม", "โอ๊ต", "แบงค์", "มิ้นท์", "ฟ้า", "แพรว", "บีม", "นนท์", "กาย", "เติ้ล", "บอส", "พีท", "ซัน"];
+const randomThaiNick = () => THAI_NICKNAMES[Math.floor(Math.random() * THAI_NICKNAMES.length)];
+let enemyLeaderName = `หัวหน้า${randomThaiNick()}`;
+let playerName = (profile.name && profile.name !== "ผู้บัญชาการ") ? profile.name : randomThaiNick();
 let pvpP2Name = "ผู้ท้าชิง (P2)";
 let pvpBotMode = false;
 let gameMode = "solo"; // "solo" | "pvp" | "boss"
@@ -751,7 +823,8 @@ function renderLogin() {
                     <input type="file" id="login-avatar-input" accept="image/*" hidden>
                   </label>
                 </div>
-                <input id="tb-player-name" maxlength="24" value="${esc(playerName)}" placeholder="ใส่ชื่อผู้บัญชาการ" required>
+                <input id="tb-player-name" maxlength="24" value="${esc(playerName)}" placeholder="ชื่อเล่น (เว้นว่าง = ผู้เยี่ยมชม Guest)">
+                <input id="tb-player-pass" type="password" maxlength="32" value="${esc(profile.pass || "")}" placeholder="รหัสผ่าน (ไม่บังคับ — เพื่อใช้ไอดีเดิม)" style="margin-top:4px;font-size:12px;">
                 <div class="mode-pick-row">
                   <button type="button" class="login-play-btn ui13-btn ui13-play" style="height:46px;flex:1;" data-pick-mode="solo" data-ui-btn="btnPlayGame" title="เข้าเล่นเกม">เข้าเล่นเกม</button>
                   <button type="button" class="mode-pick-btn ui13-btn ui13-pvpbattle" style="height:46px;flex:1;" data-pick-mode="pvp" title="ประลอง PVP">ประลอง PVP</button>
@@ -809,7 +882,11 @@ function renderLogin() {
     btn.onclick = () => {
       tryEnterFullscreen();
       gameMode = btn.dataset.pickMode;
-      playerName = root.querySelector("#tb-player-name").value.trim() || "ผู้บัญชาการ";
+      const rawName = root.querySelector("#tb-player-name")?.value.trim() || "";
+      const rawPass = root.querySelector("#tb-player-pass")?.value.trim() || "";
+      playerName = rawName || `Guest-${randomThaiNick()}`;
+      profile.pass = rawPass;
+      profile.isGuest = !rawName && !rawPass;
       saveProfile();
       renderArmySetup();
     };
@@ -1104,7 +1181,7 @@ function renderItemShop() {
                 <small style="color:#94a3b8;font-size:10.5px;">เลือกซื้อไอเทม (พกได้ 5 ชิ้น), หินธาตุติดตัวละคร และสัตว์เลี้ยงช่วยสู้</small>
               </div>
               <div style="display:flex;align-items:center;gap:6px;">
-                <span style="padding:3px 10px;border-radius:8px;background:#1e293b;border:1.5px solid #facc15;font-weight:800;font-size:12px;color:#fde68a;">💰 ${profile.coins}</span>
+                <span style="display:inline-flex;align-items:center;justify-content:center;min-width:92px;height:30px;padding:0 12px 0 26px;background:url('./assets/ui/frames/pill-money.png') center / 100% 100% no-repeat;font-weight:900;font-size:12px;color:#fef3c7;text-shadow:0 1px 2px #000;">${profile.coins}</span>
                 <button type="button" id="btn-up-money" class="stage-pill" style="padding:3px 9px;font-size:10.5px;background:#b45309;color:#fff;border-color:#fde047;" ${profile.moneyLv >= 99 || profile.coins < moneyUpCost ? "disabled" : ""}>🔨 ตีบวก Money Lv.${profile.moneyLv}/99 (${moneyUpCost}💰)</button>
                 <button type="button" id="shop-back-army" class="ui13-btn ui20-back" style="width:96px;height:36px;" title="กลับ">กลับ</button>
               </div>
@@ -1768,9 +1845,22 @@ function openBattle(stageId, stageNum = null) {
   petCooldown = 0;
   enemyBossSprite = `./assets/monsters/boss/${Math.floor(Math.random() * 8) + 1}.png`;
   units = buildBattleUnits();
-  const cfgW = currentStage.weatherId || currentStage.weatherMode || "rain";
-  activeWeatherId = cfgW === "random" ? pickRandomWeatherId(lastWeatherId) : cfgW;
+  const safeKeys = new Set(units.map((u) => `${u.r},${u.c}`));
+  stageProps = generateStageProps(gridRows, gridCols, safeKeys, { min: 4, max: 7 });
+  Promise.all([
+    loadPropSheetFrames("./assets/props/liftable-5x2.png"),
+    loadPropSheetFrames("./assets/props/heavy-5x2.png"),
+  ]).then(() => { if (root.querySelector("#tac-iso-board")) renderMap(); });
+  activeWeatherId = turnNum === 1 && currentStageNum <= 1 ? "clear" : (typeof window !== "undefined" && !window.__dsfFirstBattleDone ? (window.__dsfFirstBattleDone = true, "clear") : pickRandomWeatherId(lastWeatherId));
   lastWeatherId = activeWeatherId;
+  timeOfDay = currentStageNum <= 1 ? "day" : (Math.random() < 0.5 ? "night" : "day");
+  if (timeOfDay === "night") {
+    for (const u of units) {
+      if (u.side === "enemy") {
+        u.atk = Math.round(Number(u.atk || 20) * 1.2); // +20% monster ATK at night
+      }
+    }
+  }
   activeWeatherOpacity = Number(currentStage.weatherOpacity ?? 0.72);
   activeWeatherImage = String(currentStage.weatherImage || "");
   activeWeatherModsEnabled = currentStage.weatherModifiersEnabled !== false;
@@ -2113,7 +2203,7 @@ async function playCombatCutscene(attacker, defender, isSkill) {
             <div class="cs-num-row"><span class="cs-big-hp" id="cs-hp-left">${leftUnit.hp}</span><div class="cs-def-box">DEF <span class="cs-def-stars">${buildStars(leftDef)}</span></div></div>
           </div>
         </div>
-        ${guardObj ? `<img class="cs-guardian-back ${defender.side === "player" ? "guard-front" : ""}" id="cs-guardian-back" src="${BLANK_PX}" data-slice-src="${esc(guardImg)}" alt="${esc(guardObj.name)}">` : ""}
+        ${guardObj ? `<img class="cs-guardian-back ${defender.side === "player" ? "guard-front" : ""}" id="cs-guardian-back" src="${BLANK_PX}" alt="${esc(guardObj.name)}">` : ""}
         <img class="cs-actor ${guardObj ? "with-guardian" : ""}" id="cs-actor-left" src="${esc(leftUnit.frames[0])}" alt="">
       </div>
       <div class="cs-divider"></div>
@@ -2143,12 +2233,21 @@ async function playCombatCutscene(attacker, defender, isSkill) {
       await wait(stepMs);
     }
   };
+  const GUARDIAN_SHEET_FILE = {
+    thai: "./assets/teachers/stands/sheets-8x10/thai.png",
+    math: "./assets/teachers/stands/sheets-8x10/math.png",
+    science: "./assets/teachers/stands/science.png",
+    social: "./assets/teachers/stands/sheets-8x10/social.png",
+    pe: "./assets/teachers/stands/sheets-8x10/sport.png",
+    art: "./assets/teachers/stands/sheets-8x10/art.png",
+    career: "./assets/teachers/stands/sheets-8x10/career.png",
+    language: "./assets/teachers/stands/sheets-8x10/eng.png",
+    computer: "./assets/teachers/stands/sheets-8x10/computer.png",
+  };
   const loadGuardianFrames = async (gid) => {
     if (!gid) return null;
     const isSci = gid === "science";
-    const url = isSci
-      ? `./assets/teachers/stands/science.png`
-      : `./assets/teachers/stands/sheets-8x10/${gid}.png`;
+    const url = GUARDIAN_SHEET_FILE[gid] || `./assets/teachers/stands/sheets-8x10/${gid}.png`;
     const rows = isSci ? 7 : 10;
     const res = await sliceSpriteSheet(url, cfg, { cols: 8, rows });
     const f = res.frames || [];
@@ -2269,10 +2368,15 @@ async function playCombatCutscene(attacker, defender, isSkill) {
       await playRow(gEl, gFrames.attack, 42);
     }
     // Cast Skill (Row 5) twice!
+    const slicedKruFx = kruPowerUrl ? await sliceEffectSheet(kruPowerUrl) : [];
     for (let cast = 1; cast <= 2; cast++) {
       spawnCutsceneFx(defSideEl, gFxUrl, "cs-fx-burst");
-      if (kruPowerUrl && cast === 1) {
-        defSideEl?.insertAdjacentHTML("beforeend", `<img class="cs-kru-power" src="${esc(kruPowerUrl)}" alt="">`);
+      if (slicedKruFx.length) {
+        const fxImg = document.createElement("img");
+        fxImg.className = "cs-kru-power";
+        fxImg.src = slicedKruFx[(cast - 1) % slicedKruFx.length];
+        defSideEl?.appendChild(fxImg);
+        setTimeout(() => fxImg.remove(), 680);
       }
       if (gEl && gFrames?.skill?.length) {
         await playRow(gEl, gFrames.skill, 42);
@@ -2478,12 +2582,42 @@ function showKruPowerSplash(guardObj) {
   el.innerHTML = `
     <div class="tac-kru-splash-inner">
       <img class="tac-kru-splash-teacher" src="${BLANK_PX}" data-slice-src="${esc(img)}" alt="${esc(guardObj.name)}">
-      <img class="tac-kru-splash-fx" src="${esc(fx)}" alt="">
+      <img class="tac-kru-splash-fx" src="${BLANK_PX}" alt="">
     </div>
   `;
   vp.appendChild(el);
   hydrateSlicedImages(el, cfg);
-  setTimeout(() => el.remove(), 950);
+  const fxEl = el.querySelector(".tac-kru-splash-fx");
+  const tEl = el.querySelector(".tac-kru-splash-teacher");
+  // Slice FX sheet to remove black box background & animate single frames
+  sliceEffectSheet(fx).then((frames) => {
+    if (!fxEl || !frames?.length) return;
+    let i = 0;
+    fxEl.src = frames[0];
+    const tm = setInterval(() => {
+      if (!el.isConnected) { clearInterval(tm); return; }
+      i = (i + 1) % frames.length;
+      fxEl.src = frames[i];
+    }, 110);
+  });
+  // Animate teacher Row 5 (skill) from 8x10 sheet if available
+  const isSci = guardObj.id === "science";
+  const gMap = { pe: "sport", language: "eng" };
+  const tFile = gMap[guardObj.id] || guardObj.id;
+  const tUrl = isSci ? "./assets/teachers/stands/science.png" : `./assets/teachers/stands/sheets-8x10/${tFile}.png`;
+  sliceSpriteSheet(tUrl, cfg, { cols: 8, rows: isSci ? 7 : 10 }).then((res) => {
+    const skillRow = (res.frames || []).slice(32, 40);
+    if (!tEl || !skillRow.length) return;
+    tEl.removeAttribute("data-slice-src");
+    let ti = 0;
+    tEl.src = skillRow[0];
+    const ttm = setInterval(() => {
+      if (!el.isConnected) { clearInterval(ttm); return; }
+      ti = (ti + 1) % skillRow.length;
+      tEl.src = skillRow[ti];
+    }, 95);
+  });
+  setTimeout(() => el.remove(), 1100);
 }
 
 function openGuardianOrSkillModal(userUnit) {
@@ -2909,22 +3043,23 @@ function renderMap() {
       const isMyTeam = u.side === activeSide;
       const hpCls = u.hp <= 0 ? "hp-black" : (isMyTeam ? "hp-green" : "hp-red");
       const statusIco = u.hp <= 0 ? "💀" : u.stunned ? "💫" : u.poisonTurns > 0 ? "☠️" : u.burnTurns > 0 ? "🔥" : "";
-      const feetFxUrl = u.hp > 0 && u.element ? resolveEffectUrl(FEET_FX_MAP[u.element] || "", u.element) : "";
-      const reviveFxUrl = u.hp > 0 && u._justRevivedAt && Date.now() - u._justRevivedAt < 1800 ? resolveEffectUrl(FEET_FX_MAP.absorption, "absorption") : "";
+      const visAlpha = u.side === "enemy" ? getEnemyVisibilityAlpha(u) : 1;
+      const feetFxUrl = u.hp > 0 && u.element && visAlpha > 0 ? resolveEffectUrl(FEET_FX_MAP[u.element] || "", u.element) : "";
+      const reviveFxUrl = u.hp > 0 && visAlpha > 0 && u._justRevivedAt && Date.now() - u._justRevivedAt < 1800 ? resolveEffectUrl(FEET_FX_MAP.absorption, "absorption") : "";
       if (feetFxUrl) {
         const ready = getReadyFxFrames(feetFxUrl);
         const fSrc = ready?.length ? ready[fxFrameTick % ready.length] : BLANK_PX;
-        feetAurasHtml += `<img class="tac-feet-fx" data-fx-url="${esc(feetFxUrl)}" src="${fSrc}" alt="" style="left:${pt.x}%;top:${pt.y.toFixed(2)}%;transform:translate(-50%,-50%) scale(${pt.scale.toFixed(3)});visibility:${ready?.length ? "visible" : "hidden"};">`;
+        feetAurasHtml += `<img class="tac-feet-fx" data-fx-url="${esc(feetFxUrl)}" src="${fSrc}" alt="" style="left:${pt.x}%;top:${pt.y.toFixed(2)}%;opacity:${visAlpha};transform:translate(-50%,-50%) scale(${pt.scale.toFixed(3)});visibility:${ready?.length ? "visible" : "hidden"};">`;
       }
       if (reviveFxUrl) {
         const readyR = getReadyFxFrames(reviveFxUrl);
         const rSrc = readyR?.length ? readyR[fxFrameTick % readyR.length] : BLANK_PX;
-        feetAurasHtml += `<img class="tac-feet-fx" data-fx-url="${esc(reviveFxUrl)}" src="${rSrc}" alt="" style="left:${pt.x}%;top:${(pt.y + 0.6).toFixed(2)}%;transform:translate(-50%,-50%) scale(${pt.scale.toFixed(3)});visibility:${readyR?.length ? "visible" : "hidden"};">`;
+        feetAurasHtml += `<img class="tac-feet-fx" data-fx-url="${esc(reviveFxUrl)}" src="${rSrc}" alt="" style="left:${pt.x}%;top:${(pt.y + 0.6).toFixed(2)}%;opacity:${visAlpha};transform:translate(-50%,-50%) scale(${pt.scale.toFixed(3)});visibility:${readyR?.length ? "visible" : "hidden"};">`;
       }
       return `
         <div class="tac-unit ${u.side} ${isSel ? "selected" : ""} ${u.acted ? "acted" : ""} ${u.hp <= 0 ? "fallen" : ""}"
              data-unit-id="${esc(u.id)}"
-             style="left:${pt.x}%;top:${pt.y}%;z-index:${pt.z};transform:translate(-50%,-88%) scale(${pt.scale.toFixed(3)});">
+             style="left:${pt.x}%;top:${pt.y}%;z-index:${pt.z};opacity:${visAlpha};transition:opacity 0.25s ease;pointer-events:${visAlpha > 0 ? "auto" : "none"};transform:translate(-50%,-88%) scale(${pt.scale.toFixed(3)});">
           ${statusIco ? `<span class="tac-unit-status-ico">${statusIco}</span>` : ""}
           <div class="tac-unit-hp-bar"><div class="tac-unit-hp-fill ${hpCls}" style="width:${hpPct}%"></div></div>
           <div class="tac-unit-ring" data-pick-unit="${esc(u.id)}"></div>
@@ -2982,7 +3117,8 @@ function renderMap() {
           ${selUnit ? (() => {
             const guardObj = activeGuardianId ? getStandsList().find((s) => s.id === activeGuardianId) : null;
             const guardImg = guardObj ? standPreviewImg(getStandsList(), guardObj.id) : "";
-            const uDef = Number(selUnit.def || 0) + getTerrainInfo(grid[selUnit.r][selUnit.c].terrain).defBonus;
+            const coverBonus = getPropCoverBonus(selUnit);
+            const uDef = Number(selUnit.def || 0) + getTerrainInfo(grid[selUnit.r][selUnit.c].terrain).defBonus + coverBonus;
             const uEl = ELEMENTS[selUnit.element || ""] || ELEMENTS[""];
             return `
             ${guardObj ? `
@@ -2995,7 +3131,7 @@ function renderMap() {
             <img class="tac-info-portrait" src="${esc(selUnit.frames[0])}" alt="">
             <div class="tac-info-bars">
               <div class="tac-info-title">${esc(selUnit.name)}</div>
-              <div class="tac-info-stat-pill">⚔️${selUnit.atk} · 🛡️${uDef} · ${uEl.icon}${uEl.name}</div>
+              <div class="tac-info-stat-pill">⚔️${selUnit.atk} · 🛡️${uDef}${coverBonus ? ` (+${coverBonus})` : ""} · ${uEl.icon}${uEl.name}</div>
               <div class="tac-info-bar-row"><span>❤️</span><div class="tac-info-bar"><div class="tac-info-bar-hp" style="width:${uHpPct}%"></div></div></div>
               <div class="tac-info-bar-row"><span>⚡</span><div class="tac-info-bar"><div class="tac-info-bar-sp" style="width:${uSpPct}%"></div></div></div>
             </div>
@@ -3007,13 +3143,29 @@ function renderMap() {
           })() : ""}
         </div>
 
-        <!-- Far-Right Above Unit Info: Pet Button with Cooldown -->
+        <!-- Far-Right Above Unit Info: Pet Button (Lift/Throw paused; Cover DEF active) -->
         <button type="button" id="cmd-pet" class="tac-pet-btn" title="สัตว์เลี้ยงช่วยสู้" ${turnSide === "player" && !busy && petCooldown <= 0 ? "" : "disabled"}>
           🐾 สัตว์เลี้ยง${petCooldown > 0 ? ` (${petCooldown})` : ""}
         </button>
 
-        <!-- Top-Right: Exit Image Button -->
-        <div class="tac-hud-topright" style="display:flex;align-items:center;gap:6px;">
+        <!-- Top-Right: Enemy Total HP Bar + Exit Image Button -->
+        <div class="tac-hud-topright" style="display:flex;align-items:center;gap:8px;">
+          ${(() => {
+            const eUnits = units.filter((u) => u.side === "enemy");
+            const eHp = eUnits.reduce((s, x) => s + Math.max(0, x.hp), 0);
+            const eMax = Math.max(1, eUnits.reduce((s, x) => s + Math.max(1, x.maxHp), 0));
+            const ePct = Math.round((eHp / eMax) * 100);
+            return `
+              <div style="min-width:146px;padding:7px 14px;background:url('./assets/ui/frames/bar-dark.png') center / 100% 100% no-repeat;border:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.65));">
+                <div style="display:flex;justify-content:space-between;font-size:10px;font-weight:900;color:#fecaca;margin-bottom:3px;">
+                  <span>😈 ${esc(enemyLeaderName)}</span><span>${eHp} / ${eMax}</span>
+                </div>
+                <div style="height:6px;border-radius:999px;background:#0f172a;overflow:hidden;">
+                  <div style="height:100%;width:${ePct}%;background:linear-gradient(90deg,#dc2626,#f87171);transition:width 0.25s ease;"></div>
+                </div>
+              </div>
+            `;
+          })()}
           ${gameMode === "pvp" ? `<button type="button" id="btn-pvp-bot" style="padding:5px 10px;border-radius:999px;border:1.5px solid #fde047;background:rgba(15,23,42,0.88);color:#fde047;font-size:11px;font-weight:800;cursor:pointer;">🆚 ${turnSide === "player" ? "P1" : "P2"} · 🤖 บอท: ${pvpBotMode ? "เปิด" : "ปิด"}</button>` : ""}
           <button type="button" id="btn-exit-game" class="ui13-btn ui20-exit" style="width:124px;height:42px;" data-ui-btn="hudExit" title="ออกจากเกม" aria-label="ออกจากเกม">ออกจากเกม</button>
         </div>
@@ -3026,6 +3178,13 @@ function renderMap() {
             </svg>
             ${endArrowHtml}
             ${feetAurasHtml}
+            ${stageProps.map((p) => {
+              const pt = perspectivePoint(p.r + 0.5, p.c + 0.5, gridCols, gridRows, stageQuad, stageMinScale, stageMaxScale);
+              const sheetUrl = p.liftable ? "./assets/props/liftable-5x2.png" : "./assets/props/heavy-5x2.png";
+              const frames = propFramesCache.get(sheetUrl);
+              const src = frames?.[getPropSpriteIdx(p)] || BLANK_PX;
+              return `<div class="tac-prop" data-prop-uid="${esc(p.uid)}" title="${esc(p.name)}" style="left:${pt.x}%;top:${pt.y}%;z-index:${pt.z};transform:translate(-50%,-82%) scale(${pt.scale.toFixed(3)});"><img src="${src}" alt="${esc(p.name)}"></div>`;
+            }).join("")}
             ${unitsHtml}
           </div>
         </main>
@@ -3042,7 +3201,7 @@ function renderMap() {
         ${(() => {
           const wDef = getWeatherDef(activeWeatherId);
           const tip = activeWeatherModsEnabled ? wDef.desc : `${wDef.name} (ปิดผลบัฟ/ดีบัฟแล้ว)`;
-          return `<div class="weather-badge-pill" title="${esc(tip)}">${wDef.icon} ${esc(wDef.name)}</div>`;
+          return `<div class="weather-badge-pill" title="${esc(tip)}">${timeOfDay === "night" ? "🌙 กลางคืน (มอน+20%)" : "☀️ กลางวัน"} · ${wDef.icon} ${esc(wDef.name)}</div>`;
         })()}
 
         <!-- Bottom-Right: End Turn Image Button -->
@@ -3078,6 +3237,38 @@ function renderMap() {
   });
   root.querySelector("#cmd-item")?.addEventListener("click", () => openBattleItemPicker(selUnit));
   root.querySelector("#cmd-pet")?.addEventListener("click", () => openBattlePetPicker(selUnit));
+  root.querySelector("#btn-prop-act")?.addEventListener("click", () => {
+    if (!selUnit || selUnit.side !== "player" || selUnit.hp <= 0) return;
+    if (selUnit.holdingProp) {
+      const prop = selUnit.holdingProp;
+      const tr = getThrowRange(selUnit);
+      const enemies = units
+        .filter((u) => u.side === "enemy" && u.hp > 0 && Math.abs(u.r - selUnit.r) + Math.abs(u.c - selUnit.c) <= tr)
+        .sort((a, b) => (Math.abs(a.r - selUnit.r) + Math.abs(a.c - selUnit.c)) - (Math.abs(b.r - selUnit.r) + Math.abs(b.c - selUnit.c)));
+      selUnit.holdingProp = null;
+      if (enemies.length) {
+        const tgt = enemies[0];
+        const dmg = Number(prop.throwDamage || 22);
+        tgt.hp = Math.max(0, tgt.hp - dmg);
+        syncUnitTroops(tgt);
+        showTurnBanner(`💨 โยน${prop.name} โดน ${tgt.name} (-${dmg} HP)!`, false);
+        checkBattleEnd();
+      } else {
+        const nr = Math.max(0, Math.min(gridRows - 1, selUnit.r));
+        const nc = Math.max(0, Math.min(gridCols - 1, selUnit.c + 1));
+        stageProps.push({ ...prop, r: nr, c: nc });
+        showTurnBanner(`วาง${prop.name} ขวางทางแล้ว (+1 DEF)`, false);
+      }
+      renderMap();
+    } else {
+      const adj = getAdjacentLiftableProp(selUnit, stageProps);
+      if (!adj) return;
+      stageProps = stageProps.filter((p) => p.uid !== adj.uid);
+      selUnit.holdingProp = adj;
+      showTurnBanner(`ยก${adj.name} แล้ว! (ระยะโยน ${getThrowRange(selUnit)} ช่อง)`, false);
+      renderMap();
+    }
+  });
 
   root.querySelector("#cmd-skill")?.addEventListener("click", () => {
     openGuardianOrSkillModal(selUnit);
@@ -3124,7 +3315,26 @@ function renderMap() {
         return;
       }
       if (selUnit && actionMode === "move" && reachableMap.has(key)) {
-        walkUnitAlongPath(selUnit, reachableMap.get(key).path);
+        const destPath = reachableMap.get(key).path;
+        const vp = root.querySelector("#vp-16x9");
+        if (!vp) { walkUnitAlongPath(selUnit, destPath); return; }
+        vp.querySelector("#tac-move-confirm")?.remove();
+        const bg = document.createElement("div");
+        bg.className = "tac-confirm-bg";
+        bg.id = "tac-move-confirm";
+        bg.innerHTML = `
+          <div class="tac-confirm-card" data-ui-win="popup" style="width:min(88%,320px);text-align:center;">
+            <h3 style="margin:0 0 6px;color:#fde68a;">👣 ยืนยันการเดิน?</h3>
+            <p style="margin:0 0 12px;font-size:13px;color:#e2e8f0;">ให้ <b>${esc(selUnit.name)}</b> เดินไปที่ช่อง (${r + 1}, ${c + 1}) ไหม?</p>
+            <div style="display:flex;gap:10px;justify-content:center;">
+              <button type="button" id="mv-go" class="tac-confirm-btn go">ยืนยันเดิน</button>
+              <button type="button" id="mv-no" class="tac-confirm-btn cancel">ยกเลิก</button>
+            </div>
+          </div>
+        `;
+        vp.appendChild(bg);
+        bg.querySelector("#mv-go").onclick = () => { bg.remove(); walkUnitAlongPath(selUnit, destPath); };
+        bg.querySelector("#mv-no").onclick = () => bg.remove();
         return;
       }
       // Clicked empty ground: hide Unit Info panel cleanly!

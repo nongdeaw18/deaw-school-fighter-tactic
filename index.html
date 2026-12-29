@@ -528,7 +528,7 @@
 
       /* Center-Screen Turn Notification Banner (pops up ~1.4s then fades out!) */
       .tac-turn-toast {
-        position: absolute; left: 50%; top: 42%; transform: translate(-50%,-50%);
+        position: absolute; left: 46%; top: 46%; transform: translate(-50%,-50%);
         z-index: 70; pointer-events: none;
         min-width: min(76%, 480px); max-width: 84%;
         padding: 18px 86px; border: none; border-radius: 0;
@@ -816,11 +816,24 @@
       }
       .tac-unit.acted { filter: brightness(0.7) saturate(0.72); }
       .tac-unit.fallen .tac-unit-sprite {
-        transform: rotate(-86deg) translateY(16px);
-        filter: grayscale(0.75) brightness(0.75);
+        transform: translateY(14px) !important;
+        filter: grayscale(0.75) brightness(0.78);
+      }
+      .tac-unit.fallen .tac-unit-sprite.flip {
+        transform: scaleX(-1) translateY(14px) !important;
       }
       .tac-unit.fallen .tac-unit-ring {
         border-color: #334155; background: rgba(15,23,42,0.45); box-shadow: none;
+      }
+      .tac-prop {
+        position: absolute;
+        width: 58px; height: 58px;
+        pointer-events: none;
+        transform-origin: center bottom;
+        filter: drop-shadow(0 6px 8px rgba(0,0,0,0.48));
+      }
+      .tac-prop img {
+        width: 100%; height: 100%; object-fit: contain; display: block;
       }
       .tac-unit-ring {
         position: absolute; bottom: 2px; left: 50%; transform: translateX(-50%);
@@ -1098,6 +1111,6 @@
       <b>กรุณาหมุนจอเป็นแนวนอน (Landscape)</b>
     </div>
     <script src="media.js"></script>
-    <script type="module" src="js/game-shell.js?v=20261229c"></script>
+    <script type="module" src="js/game-shell.js?v=20261229d"></script>
   </body>
 </html>
