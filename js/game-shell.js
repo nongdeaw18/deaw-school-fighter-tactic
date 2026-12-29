@@ -3191,6 +3191,10 @@ function renderMap() {
           </div>
         </main>
 
+        <!-- Layer 1: GPU-accelerated Foreground Overlay + Weather -->
+        <div class="wf-layer-root" aria-hidden="true">
+          <img class="wf-foreground-img" src="./assets/foreground/${["fg_01_mango_bougainvillea.png","fg_02_school_fence_pole.png","fg_03_thai_street_flags.png"][(currentStageNum - 1) % 3]}" alt="" decoding="async" style="opacity:0.88;">
+        </div>
         <!-- DOM/CSS Weather & Vision Layer (pointer-events: none, zero canvas) -->
         ${buildWeatherOverlayHtml({
           weatherId: activeWeatherId,

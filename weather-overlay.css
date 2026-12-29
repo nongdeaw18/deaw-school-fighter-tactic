@@ -1,0 +1,69 @@
+/* Lightweight GPU-accelerated Weather & Foreground Overlay CSS */
+.wf-layer-root {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 30;
+  contain: strict;
+}
+
+.wf-weather-wrap {
+  position: absolute;
+  inset: -12%;
+  will-change: transform, opacity;
+}
+
+.wf-weather-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wf-foreground-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 35;
+  pointer-events: none;
+}
+
+.wf-anim-fall-fast  { animation: wfFall 1.1s linear infinite; }
+.wf-anim-fall-storm { animation: wfFall 0.7s linear infinite; }
+.wf-anim-fall-slow  { animation: wfFall 4.5s linear infinite; }
+.wf-anim-drift-right { animation: wfDrift 5.0s ease-in-out infinite alternate; }
+.wf-anim-drift-slow  { animation: wfDrift 7.0s ease-in-out infinite alternate; }
+.wf-anim-pulse-soft  { animation: wfPulse 3.6s ease-in-out infinite alternate; }
+
+@keyframes wfFall {
+  0%   { transform: translate3d(0, -6%, 0); }
+  100% { transform: translate3d(-4%, 6%, 0); }
+}
+
+@keyframes wfDrift {
+  0%   { transform: translate3d(-3%, -2%, 0); }
+  100% { transform: translate3d(3%, 2%, 0); }
+}
+
+@keyframes wfPulse {
+  0%   { opacity: 0.35; transform: scale(1); }
+  100% { opacity: 0.65; transform: scale(1.03); }
+}
+
+.wf-storm-flash {
+  position: absolute;
+  inset: 0;
+  background: #eef7ff;
+  opacity: 0;
+  animation: wfFlash 6s linear infinite;
+}
+
+@keyframes wfFlash {
+  0%, 92%, 95%, 100% { opacity: 0; }
+  93% { opacity: 0.16; }
+  94% { opacity: 0.04; }
+  94.5% { opacity: 0.12; }
+}
