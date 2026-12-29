@@ -1,0 +1,3462 @@
+{
+  "root": "C:\\Daaw Dev\\turn-based-game\\assets",
+  "folders": [
+    "Effects",
+    "Enemies",
+    "Items",
+    "monster",
+    "Pets",
+    "Stages",
+    "Stand",
+    "Stones",
+    "Weapons",
+    "Players",
+    "Terrain",
+    "UI"
+  ],
+  "categories": {
+    "Effects": [
+      {
+        "name": "dark.png",
+        "relPath": "Effects/attack/dark.png",
+        "url": "./assets/Effects/attack/dark.png"
+      },
+      {
+        "name": "earth.png",
+        "relPath": "Effects/attack/earth.png",
+        "url": "./assets/Effects/attack/earth.png"
+      },
+      {
+        "name": "fire.png",
+        "relPath": "Effects/attack/fire.png",
+        "url": "./assets/Effects/attack/fire.png"
+      },
+      {
+        "name": "light.png",
+        "relPath": "Effects/attack/light.png",
+        "url": "./assets/Effects/attack/light.png"
+      },
+      {
+        "name": "water.png",
+        "relPath": "Effects/attack/water.png",
+        "url": "./assets/Effects/attack/water.png"
+      },
+      {
+        "name": "wind.png",
+        "relPath": "Effects/attack/wind.png",
+        "url": "./assets/Effects/attack/wind.png"
+      },
+      {
+        "name": "circuit.png",
+        "relPath": "Effects/circuit.png",
+        "url": "./assets/Effects/circuit.png"
+      },
+      {
+        "name": "absorption.png",
+        "relPath": "Effects/feet/absorption.png",
+        "url": "./assets/Effects/feet/absorption.png"
+      },
+      {
+        "name": "dark.png",
+        "relPath": "Effects/feet/dark.png",
+        "url": "./assets/Effects/feet/dark.png"
+      },
+      {
+        "name": "earth.png",
+        "relPath": "Effects/feet/earth.png",
+        "url": "./assets/Effects/feet/earth.png"
+      },
+      {
+        "name": "fire.png",
+        "relPath": "Effects/feet/fire.png",
+        "url": "./assets/Effects/feet/fire.png"
+      },
+      {
+        "name": "light.png",
+        "relPath": "Effects/feet/light.png",
+        "url": "./assets/Effects/feet/light.png"
+      },
+      {
+        "name": "water.png",
+        "relPath": "Effects/feet/water.png",
+        "url": "./assets/Effects/feet/water.png"
+      },
+      {
+        "name": "wind.png",
+        "relPath": "Effects/feet/wind.png",
+        "url": "./assets/Effects/feet/wind.png"
+      },
+      {
+        "name": "circuit.png",
+        "relPath": "Effects/guardian/circuit.png",
+        "url": "./assets/Effects/guardian/circuit.png"
+      },
+      {
+        "name": "fireball.png",
+        "relPath": "Effects/guardian/fireball.png",
+        "url": "./assets/Effects/guardian/fireball.png"
+      },
+      {
+        "name": "impact.png",
+        "relPath": "Effects/guardian/impact.png",
+        "url": "./assets/Effects/guardian/impact.png"
+      },
+      {
+        "name": "letters.png",
+        "relPath": "Effects/guardian/letters.png",
+        "url": "./assets/Effects/guardian/letters.png"
+      },
+      {
+        "name": "magic.png",
+        "relPath": "Effects/guardian/magic.png",
+        "url": "./assets/Effects/guardian/magic.png"
+      },
+      {
+        "name": "math.png",
+        "relPath": "Effects/guardian/math.png",
+        "url": "./assets/Effects/guardian/math.png"
+      },
+      {
+        "name": "rainbow.png",
+        "relPath": "Effects/guardian/rainbow.png",
+        "url": "./assets/Effects/guardian/rainbow.png"
+      },
+      {
+        "name": "science.png",
+        "relPath": "Effects/guardian/science.png",
+        "url": "./assets/Effects/guardian/science.png"
+      },
+      {
+        "name": "shot.png",
+        "relPath": "Effects/guardian/shot.png",
+        "url": "./assets/Effects/guardian/shot.png"
+      },
+      {
+        "name": "slash.png",
+        "relPath": "Effects/guardian/slash.png",
+        "url": "./assets/Effects/guardian/slash.png"
+      },
+      {
+        "name": "vines.png",
+        "relPath": "Effects/guardian/vines.png",
+        "url": "./assets/Effects/guardian/vines.png"
+      },
+      {
+        "name": "impact.png",
+        "relPath": "Effects/impact.png",
+        "url": "./assets/Effects/impact.png"
+      },
+      {
+        "name": "art.png",
+        "relPath": "Effects/Kru power/art.png",
+        "url": "./assets/Effects/Kru power/art.png"
+      },
+      {
+        "name": "eng.jpeg",
+        "relPath": "Effects/Kru power/eng.jpeg",
+        "url": "./assets/Effects/Kru power/eng.jpeg"
+      },
+      {
+        "name": "math.png",
+        "relPath": "Effects/Kru power/math.png",
+        "url": "./assets/Effects/Kru power/math.png"
+      },
+      {
+        "name": "science.png",
+        "relPath": "Effects/Kru power/science.png",
+        "url": "./assets/Effects/Kru power/science.png"
+      },
+      {
+        "name": "social.jpeg",
+        "relPath": "Effects/Kru power/social.jpeg",
+        "url": "./assets/Effects/Kru power/social.jpeg"
+      },
+      {
+        "name": "sport.png",
+        "relPath": "Effects/Kru power/sport.png",
+        "url": "./assets/Effects/Kru power/sport.png"
+      },
+      {
+        "name": "thai.png",
+        "relPath": "Effects/Kru power/thai.png",
+        "url": "./assets/Effects/Kru power/thai.png"
+      },
+      {
+        "name": "vines.png",
+        "relPath": "Effects/Kru power/vines.png",
+        "url": "./assets/Effects/Kru power/vines.png"
+      },
+      {
+        "name": "magic.png",
+        "relPath": "Effects/magic.png",
+        "url": "./assets/Effects/magic.png"
+      },
+      {
+        "name": "more.webp",
+        "relPath": "Effects/more.webp",
+        "url": "./assets/Effects/more.webp"
+      },
+      {
+        "name": "shot.png",
+        "relPath": "Effects/shot.png",
+        "url": "./assets/Effects/shot.png"
+      },
+      {
+        "name": "skills.webp",
+        "relPath": "Effects/skills.webp",
+        "url": "./assets/Effects/skills.webp"
+      },
+      {
+        "name": "skillsB.webp",
+        "relPath": "Effects/skillsB.webp",
+        "url": "./assets/Effects/skillsB.webp"
+      },
+      {
+        "name": "slash.png",
+        "relPath": "Effects/slash.png",
+        "url": "./assets/Effects/slash.png"
+      }
+    ],
+    "Enemies": [
+      {
+        "name": "devil.webp",
+        "relPath": "Enemies/devil.webp",
+        "url": "./assets/Enemies/devil.webp"
+      },
+      {
+        "name": "enemy.webp",
+        "relPath": "Enemies/enemy.webp",
+        "url": "./assets/Enemies/enemy.webp"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mini/1.png",
+        "url": "./assets/Enemies/mini/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mini/2.png",
+        "url": "./assets/Enemies/mini/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mini/3.png",
+        "url": "./assets/Enemies/mini/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mini/4.png",
+        "url": "./assets/Enemies/mini/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mini/5.png",
+        "url": "./assets/Enemies/mini/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mini/6.png",
+        "url": "./assets/Enemies/mini/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-01/1.png",
+        "url": "./assets/Enemies/mob-01/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-01/2.png",
+        "url": "./assets/Enemies/mob-01/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-01/3.png",
+        "url": "./assets/Enemies/mob-01/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-01/4.png",
+        "url": "./assets/Enemies/mob-01/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-01/5.png",
+        "url": "./assets/Enemies/mob-01/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-01/6.png",
+        "url": "./assets/Enemies/mob-01/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-02/1.png",
+        "url": "./assets/Enemies/mob-02/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-02/2.png",
+        "url": "./assets/Enemies/mob-02/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-02/3.png",
+        "url": "./assets/Enemies/mob-02/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-02/4.png",
+        "url": "./assets/Enemies/mob-02/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-02/5.png",
+        "url": "./assets/Enemies/mob-02/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-02/6.png",
+        "url": "./assets/Enemies/mob-02/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-03/1.png",
+        "url": "./assets/Enemies/mob-03/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-03/2.png",
+        "url": "./assets/Enemies/mob-03/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-03/3.png",
+        "url": "./assets/Enemies/mob-03/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-03/4.png",
+        "url": "./assets/Enemies/mob-03/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-03/5.png",
+        "url": "./assets/Enemies/mob-03/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-03/6.png",
+        "url": "./assets/Enemies/mob-03/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-04/1.png",
+        "url": "./assets/Enemies/mob-04/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-04/2.png",
+        "url": "./assets/Enemies/mob-04/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-04/3.png",
+        "url": "./assets/Enemies/mob-04/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-04/4.png",
+        "url": "./assets/Enemies/mob-04/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-04/5.png",
+        "url": "./assets/Enemies/mob-04/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-04/6.png",
+        "url": "./assets/Enemies/mob-04/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-05/1.png",
+        "url": "./assets/Enemies/mob-05/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-05/2.png",
+        "url": "./assets/Enemies/mob-05/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-05/3.png",
+        "url": "./assets/Enemies/mob-05/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-05/4.png",
+        "url": "./assets/Enemies/mob-05/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-05/5.png",
+        "url": "./assets/Enemies/mob-05/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-05/6.png",
+        "url": "./assets/Enemies/mob-05/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-06/1.png",
+        "url": "./assets/Enemies/mob-06/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-06/2.png",
+        "url": "./assets/Enemies/mob-06/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-06/3.png",
+        "url": "./assets/Enemies/mob-06/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-06/4.png",
+        "url": "./assets/Enemies/mob-06/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-06/5.png",
+        "url": "./assets/Enemies/mob-06/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-06/6.png",
+        "url": "./assets/Enemies/mob-06/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-07/1.png",
+        "url": "./assets/Enemies/mob-07/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-07/2.png",
+        "url": "./assets/Enemies/mob-07/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-07/3.png",
+        "url": "./assets/Enemies/mob-07/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-07/4.png",
+        "url": "./assets/Enemies/mob-07/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-07/5.png",
+        "url": "./assets/Enemies/mob-07/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-07/6.png",
+        "url": "./assets/Enemies/mob-07/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-08/1.png",
+        "url": "./assets/Enemies/mob-08/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-08/2.png",
+        "url": "./assets/Enemies/mob-08/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-08/3.png",
+        "url": "./assets/Enemies/mob-08/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-08/4.png",
+        "url": "./assets/Enemies/mob-08/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-08/5.png",
+        "url": "./assets/Enemies/mob-08/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-08/6.png",
+        "url": "./assets/Enemies/mob-08/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-09/1.png",
+        "url": "./assets/Enemies/mob-09/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-09/2.png",
+        "url": "./assets/Enemies/mob-09/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-09/3.png",
+        "url": "./assets/Enemies/mob-09/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-09/4.png",
+        "url": "./assets/Enemies/mob-09/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-09/5.png",
+        "url": "./assets/Enemies/mob-09/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-09/6.png",
+        "url": "./assets/Enemies/mob-09/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/mob-10/1.png",
+        "url": "./assets/Enemies/mob-10/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/mob-10/2.png",
+        "url": "./assets/Enemies/mob-10/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/mob-10/3.png",
+        "url": "./assets/Enemies/mob-10/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/mob-10/4.png",
+        "url": "./assets/Enemies/mob-10/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/mob-10/5.png",
+        "url": "./assets/Enemies/mob-10/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/mob-10/6.png",
+        "url": "./assets/Enemies/mob-10/6.png"
+      },
+      {
+        "name": "mob.webp",
+        "relPath": "Enemies/mob.webp",
+        "url": "./assets/Enemies/mob.webp"
+      },
+      {
+        "name": "street-01.png",
+        "relPath": "mobs/custom/street-01.png",
+        "url": "./assets/mobs/custom/street-01.png"
+      },
+      {
+        "name": "street-02.png",
+        "relPath": "mobs/custom/street-02.png",
+        "url": "./assets/mobs/custom/street-02.png"
+      },
+      {
+        "name": "street-03.png",
+        "relPath": "mobs/custom/street-03.png",
+        "url": "./assets/mobs/custom/street-03.png"
+      },
+      {
+        "name": "street-04.png",
+        "relPath": "mobs/custom/street-04.png",
+        "url": "./assets/mobs/custom/street-04.png"
+      },
+      {
+        "name": "street-05.png",
+        "relPath": "mobs/custom/street-05.png",
+        "url": "./assets/mobs/custom/street-05.png"
+      },
+      {
+        "name": "street-06.png",
+        "relPath": "mobs/custom/street-06.png",
+        "url": "./assets/mobs/custom/street-06.png"
+      },
+      {
+        "name": "street-07.png",
+        "relPath": "mobs/custom/street-07.png",
+        "url": "./assets/mobs/custom/street-07.png"
+      },
+      {
+        "name": "street-08.png",
+        "relPath": "mobs/custom/street-08.png",
+        "url": "./assets/mobs/custom/street-08.png"
+      },
+      {
+        "name": "street-09.png",
+        "relPath": "mobs/custom/street-09.png",
+        "url": "./assets/mobs/custom/street-09.png"
+      },
+      {
+        "name": "street-10.png",
+        "relPath": "mobs/custom/street-10.png",
+        "url": "./assets/mobs/custom/street-10.png"
+      },
+      {
+        "name": "street-11.png",
+        "relPath": "mobs/custom/street-11.png",
+        "url": "./assets/mobs/custom/street-11.png"
+      },
+      {
+        "name": "street-12.png",
+        "relPath": "mobs/custom/street-12.png",
+        "url": "./assets/mobs/custom/street-12.png"
+      },
+      {
+        "name": "mob-01.png",
+        "relPath": "mobs/mob-01.png",
+        "url": "./assets/mobs/mob-01.png"
+      },
+      {
+        "name": "mob-02.png",
+        "relPath": "mobs/mob-02.png",
+        "url": "./assets/mobs/mob-02.png"
+      },
+      {
+        "name": "mob-03.png",
+        "relPath": "mobs/mob-03.png",
+        "url": "./assets/mobs/mob-03.png"
+      },
+      {
+        "name": "mob-04.png",
+        "relPath": "mobs/mob-04.png",
+        "url": "./assets/mobs/mob-04.png"
+      },
+      {
+        "name": "mob-05.png",
+        "relPath": "mobs/mob-05.png",
+        "url": "./assets/mobs/mob-05.png"
+      },
+      {
+        "name": "mob-06.png",
+        "relPath": "mobs/mob-06.png",
+        "url": "./assets/mobs/mob-06.png"
+      },
+      {
+        "name": "mob-07.png",
+        "relPath": "mobs/mob-07.png",
+        "url": "./assets/mobs/mob-07.png"
+      },
+      {
+        "name": "mob-08.png",
+        "relPath": "mobs/mob-08.png",
+        "url": "./assets/mobs/mob-08.png"
+      },
+      {
+        "name": "mob-09.png",
+        "relPath": "mobs/mob-09.png",
+        "url": "./assets/mobs/mob-09.png"
+      },
+      {
+        "name": "mob-10.png",
+        "relPath": "mobs/mob-10.png",
+        "url": "./assets/mobs/mob-10.png"
+      },
+      {
+        "name": "mob-01.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-01.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-01.png"
+      },
+      {
+        "name": "mob-02.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-02.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-02.png"
+      },
+      {
+        "name": "mob-03.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-03.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-03.png"
+      },
+      {
+        "name": "mob-04.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-04.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-04.png"
+      },
+      {
+        "name": "mob-05.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-05.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-05.png"
+      },
+      {
+        "name": "mob-06.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-06.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-06.png"
+      },
+      {
+        "name": "mob-07.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-07.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-07.png"
+      },
+      {
+        "name": "mob-08.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-08.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-08.png"
+      },
+      {
+        "name": "mob-09.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-09.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-09.png"
+      },
+      {
+        "name": "mob-10.png",
+        "relPath": "Enemies/03-Mobs/03-Mobs/mob-10.png",
+        "url": "./assets/Enemies/03-Mobs/03-Mobs/mob-10.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mini/1.png",
+        "url": "./assets/Enemies/08-Enemies/mini/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mini/2.png",
+        "url": "./assets/Enemies/08-Enemies/mini/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mini/3.png",
+        "url": "./assets/Enemies/08-Enemies/mini/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mini/4.png",
+        "url": "./assets/Enemies/08-Enemies/mini/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mini/5.png",
+        "url": "./assets/Enemies/08-Enemies/mini/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mini/6.png",
+        "url": "./assets/Enemies/08-Enemies/mini/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-01/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-01/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-01/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-01/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-01/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-01/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-01/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-02/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-02/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-02/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-02/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-02/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-02/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-02/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-03/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-03/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-03/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-03/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-03/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-03/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-03/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-04/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-04/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-04/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-04/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-04/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-04/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-04/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-05/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-05/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-05/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-05/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-05/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-05/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-05/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-06/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-06/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-06/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-06/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-06/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-06/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-06/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-07/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-07/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-07/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-07/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-07/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-07/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-07/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-08/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-08/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-08/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-08/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-08/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-08/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-08/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-09/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-09/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-09/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-09/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-09/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-09/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-09/6.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Enemies/08-Enemies/mob-10/1.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Enemies/08-Enemies/mob-10/2.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Enemies/08-Enemies/mob-10/3.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Enemies/08-Enemies/mob-10/4.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Enemies/08-Enemies/mob-10/5.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Enemies/08-Enemies/mob-10/6.png",
+        "url": "./assets/Enemies/08-Enemies/mob-10/6.png"
+      }
+    ],
+    "Items": [
+      {
+        "name": "brick.png",
+        "relPath": "Items/brick.png",
+        "url": "./assets/Items/brick.png"
+      },
+      {
+        "name": "chalk.png",
+        "relPath": "Items/chalk.png",
+        "url": "./assets/Items/chalk.png"
+      },
+      {
+        "name": "cooling-patch.png",
+        "relPath": "Items/cooling-patch.png",
+        "url": "./assets/Items/cooling-patch.png"
+      },
+      {
+        "name": "energy-drink.png",
+        "relPath": "Items/energy-drink.png",
+        "url": "./assets/Items/energy-drink.png"
+      },
+      {
+        "name": "energy-snack.png",
+        "relPath": "Items/energy-snack.png",
+        "url": "./assets/Items/energy-snack.png"
+      },
+      {
+        "name": "eraser.png",
+        "relPath": "Items/eraser.png",
+        "url": "./assets/Items/eraser.png"
+      },
+      {
+        "name": "01.png",
+        "relPath": "Items/gear/01.png",
+        "url": "./assets/Items/gear/01.png"
+      },
+      {
+        "name": "02.png",
+        "relPath": "Items/gear/02.png",
+        "url": "./assets/Items/gear/02.png"
+      },
+      {
+        "name": "03.png",
+        "relPath": "Items/gear/03.png",
+        "url": "./assets/Items/gear/03.png"
+      },
+      {
+        "name": "04.png",
+        "relPath": "Items/gear/04.png",
+        "url": "./assets/Items/gear/04.png"
+      },
+      {
+        "name": "05.png",
+        "relPath": "Items/gear/05.png",
+        "url": "./assets/Items/gear/05.png"
+      },
+      {
+        "name": "06.png",
+        "relPath": "Items/gear/06.png",
+        "url": "./assets/Items/gear/06.png"
+      },
+      {
+        "name": "07.png",
+        "relPath": "Items/gear/07.png",
+        "url": "./assets/Items/gear/07.png"
+      },
+      {
+        "name": "08.png",
+        "relPath": "Items/gear/08.png",
+        "url": "./assets/Items/gear/08.png"
+      },
+      {
+        "name": "09.png",
+        "relPath": "Items/gear/09.png",
+        "url": "./assets/Items/gear/09.png"
+      },
+      {
+        "name": "10.png",
+        "relPath": "Items/gear/10.png",
+        "url": "./assets/Items/gear/10.png"
+      },
+      {
+        "name": "11.png",
+        "relPath": "Items/gear/11.png",
+        "url": "./assets/Items/gear/11.png"
+      },
+      {
+        "name": "12.png",
+        "relPath": "Items/gear/12.png",
+        "url": "./assets/Items/gear/12.png"
+      },
+      {
+        "name": "bag.webp",
+        "relPath": "Items/gear/bag.webp",
+        "url": "./assets/Items/gear/bag.webp"
+      },
+      {
+        "name": "book.webp",
+        "relPath": "Items/gear/book.webp",
+        "url": "./assets/Items/gear/book.webp"
+      },
+      {
+        "name": "extra.webp",
+        "relPath": "Items/gear/extra.webp",
+        "url": "./assets/Items/gear/extra.webp"
+      },
+      {
+        "name": "gear.webp",
+        "relPath": "Items/gear/gear.webp",
+        "url": "./assets/Items/gear/gear.webp"
+      },
+      {
+        "name": "iconbag.webp",
+        "relPath": "Items/gear/iconbag.webp",
+        "url": "./assets/Items/gear/iconbag.webp"
+      },
+      {
+        "name": "iconbook.webp",
+        "relPath": "Items/gear/iconbook.webp",
+        "url": "./assets/Items/gear/iconbook.webp"
+      },
+      {
+        "name": "iconjuice.webp",
+        "relPath": "Items/gear/iconjuice.webp",
+        "url": "./assets/Items/gear/iconjuice.webp"
+      },
+      {
+        "name": "iconmaster.webp",
+        "relPath": "Items/gear/iconmaster.webp",
+        "url": "./assets/Items/gear/iconmaster.webp"
+      },
+      {
+        "name": "iconwings.webp",
+        "relPath": "Items/gear/iconwings.webp",
+        "url": "./assets/Items/gear/iconwings.webp"
+      },
+      {
+        "name": "juice.webp",
+        "relPath": "Items/gear/juice.webp",
+        "url": "./assets/Items/gear/juice.webp"
+      },
+      {
+        "name": "master.webp",
+        "relPath": "Items/gear/master.webp",
+        "url": "./assets/Items/gear/master.webp"
+      },
+      {
+        "name": "wings.webp",
+        "relPath": "Items/gear/wings.webp",
+        "url": "./assets/Items/gear/wings.webp"
+      },
+      {
+        "name": "ice-pop.png",
+        "relPath": "Items/ice-pop.png",
+        "url": "./assets/Items/ice-pop.png"
+      },
+      {
+        "name": "medal.png",
+        "relPath": "Items/medal.png",
+        "url": "./assets/Items/medal.png"
+      },
+      {
+        "name": "mug.png",
+        "relPath": "Items/mug.png",
+        "url": "./assets/Items/mug.png"
+      },
+      {
+        "name": "powder-bag.png",
+        "relPath": "Items/powder-bag.png",
+        "url": "./assets/Items/powder-bag.png"
+      },
+      {
+        "name": "school-badge.png",
+        "relPath": "Items/school-badge.png",
+        "url": "./assets/Items/school-badge.png"
+      },
+      {
+        "name": "school-book.png",
+        "relPath": "Items/school-book.png",
+        "url": "./assets/Items/school-book.png"
+      },
+      {
+        "name": "school-milk.png",
+        "relPath": "Items/school-milk.png",
+        "url": "./assets/Items/school-milk.png"
+      },
+      {
+        "name": "school-stamp.png",
+        "relPath": "Items/school-stamp.png",
+        "url": "./assets/Items/school-stamp.png"
+      },
+      {
+        "name": "soda.png",
+        "relPath": "Items/soda.png",
+        "url": "./assets/Items/soda.png"
+      },
+      {
+        "name": "spinning-top.png",
+        "relPath": "Items/spinning-top.png",
+        "url": "./assets/Items/spinning-top.png"
+      },
+      {
+        "name": "spray.png",
+        "relPath": "Items/spray.png",
+        "url": "./assets/Items/spray.png"
+      },
+      {
+        "name": "water-balloon.png",
+        "relPath": "Items/water-balloon.png",
+        "url": "./assets/Items/water-balloon.png"
+      },
+      {
+        "name": "brick.webp",
+        "relPath": "item-icons/brick.webp",
+        "url": "./assets/item-icons/brick.webp"
+      },
+      {
+        "name": "chalk.webp",
+        "relPath": "item-icons/chalk.webp",
+        "url": "./assets/item-icons/chalk.webp"
+      },
+      {
+        "name": "cooling-patch.webp",
+        "relPath": "item-icons/cooling-patch.webp",
+        "url": "./assets/item-icons/cooling-patch.webp"
+      },
+      {
+        "name": "energy-drink.webp",
+        "relPath": "item-icons/energy-drink.webp",
+        "url": "./assets/item-icons/energy-drink.webp"
+      },
+      {
+        "name": "energy-snack.webp",
+        "relPath": "item-icons/energy-snack.webp",
+        "url": "./assets/item-icons/energy-snack.webp"
+      },
+      {
+        "name": "eraser.webp",
+        "relPath": "item-icons/eraser.webp",
+        "url": "./assets/item-icons/eraser.webp"
+      },
+      {
+        "name": "ice-pop.webp",
+        "relPath": "item-icons/ice-pop.webp",
+        "url": "./assets/item-icons/ice-pop.webp"
+      },
+      {
+        "name": "medal.webp",
+        "relPath": "item-icons/medal.webp",
+        "url": "./assets/item-icons/medal.webp"
+      },
+      {
+        "name": "mug.webp",
+        "relPath": "item-icons/mug.webp",
+        "url": "./assets/item-icons/mug.webp"
+      },
+      {
+        "name": "powder-bag.webp",
+        "relPath": "item-icons/powder-bag.webp",
+        "url": "./assets/item-icons/powder-bag.webp"
+      },
+      {
+        "name": "school-badge.webp",
+        "relPath": "item-icons/school-badge.webp",
+        "url": "./assets/item-icons/school-badge.webp"
+      },
+      {
+        "name": "school-book.webp",
+        "relPath": "item-icons/school-book.webp",
+        "url": "./assets/item-icons/school-book.webp"
+      },
+      {
+        "name": "school-milk.webp",
+        "relPath": "item-icons/school-milk.webp",
+        "url": "./assets/item-icons/school-milk.webp"
+      },
+      {
+        "name": "school-stamp.webp",
+        "relPath": "item-icons/school-stamp.webp",
+        "url": "./assets/item-icons/school-stamp.webp"
+      },
+      {
+        "name": "soda.webp",
+        "relPath": "item-icons/soda.webp",
+        "url": "./assets/item-icons/soda.webp"
+      },
+      {
+        "name": "spinning-top.webp",
+        "relPath": "item-icons/spinning-top.webp",
+        "url": "./assets/item-icons/spinning-top.webp"
+      },
+      {
+        "name": "spray.webp",
+        "relPath": "item-icons/spray.webp",
+        "url": "./assets/item-icons/spray.webp"
+      },
+      {
+        "name": "water-balloon.webp",
+        "relPath": "item-icons/water-balloon.webp",
+        "url": "./assets/item-icons/water-balloon.webp"
+      }
+    ],
+    "monster": [
+      {
+        "name": "1.png",
+        "relPath": "monsters/boss/1.png",
+        "url": "./assets/monsters/boss/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "monsters/boss/2.png",
+        "url": "./assets/monsters/boss/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "monsters/boss/3.png",
+        "url": "./assets/monsters/boss/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "monsters/boss/4.png",
+        "url": "./assets/monsters/boss/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "monsters/boss/5.png",
+        "url": "./assets/monsters/boss/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "monsters/boss/6.png",
+        "url": "./assets/monsters/boss/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "monsters/boss/7.png",
+        "url": "./assets/monsters/boss/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "monsters/boss/8.png",
+        "url": "./assets/monsters/boss/8.png"
+      },
+      {
+        "name": "demon-lord-skill.png",
+        "relPath": "monsters/boss/demon-lord-skill.png",
+        "url": "./assets/monsters/boss/demon-lord-skill.png"
+      },
+      {
+        "name": "m1 attack.png",
+        "relPath": "monsters/m1 attack.png",
+        "url": "./assets/monsters/m1 attack.png"
+      },
+      {
+        "name": "m1 hurt.png",
+        "relPath": "monsters/m1 hurt.png",
+        "url": "./assets/monsters/m1 hurt.png"
+      },
+      {
+        "name": "m1 idle.png",
+        "relPath": "monsters/m1 idle.png",
+        "url": "./assets/monsters/m1 idle.png"
+      },
+      {
+        "name": "m1 run.png",
+        "relPath": "monsters/m1 run.png",
+        "url": "./assets/monsters/m1 run.png"
+      },
+      {
+        "name": "สไปรต์ชีตนักสู้ข้างถนนไทยชิบิ 56 ท่า-2.png",
+        "relPath": "monsters/mon1/สไปรต์ชีตนักสู้ข้างถนนไทยชิบิ 56 ท่า-2.png",
+        "url": "./assets/monsters/mon1/สไปรต์ชีตนักสู้ข้างถนนไทยชิบิ 56 ท่า-2.png"
+      },
+      {
+        "name": "สไปรต์ชีตนักสู้หมวกไฟแดง 8×7-12.png",
+        "relPath": "monsters/mon1/สไปรต์ชีตนักสู้หมวกไฟแดง 8×7-12.png",
+        "url": "./assets/monsters/mon1/สไปรต์ชีตนักสู้หมวกไฟแดง 8×7-12.png"
+      },
+      {
+        "name": "สไปรต์นักสู้ร้านพูลชิบิ 56 ท่า-8.png",
+        "relPath": "monsters/mon1/สไปรต์นักสู้ร้านพูลชิบิ 56 ท่า-8.png",
+        "url": "./assets/monsters/mon1/สไปรต์นักสู้ร้านพูลชิบิ 56 ท่า-8.png"
+      },
+      {
+        "name": "สไปรต์อาร์ตนักสู้สาวไทย 56 ท่า-5.png",
+        "relPath": "monsters/mon1/สไปรต์อาร์ตนักสู้สาวไทย 56 ท่า-5.png",
+        "url": "./assets/monsters/mon1/สไปรต์อาร์ตนักสู้สาวไทย 56 ท่า-5.png"
+      },
+      {
+        "name": "สไปรต์แอตลาสนักสู้ไบเกอร์จิบิ-7.png",
+        "relPath": "monsters/mon1/สไปรต์แอตลาสนักสู้ไบเกอร์จิบิ-7.png",
+        "url": "./assets/monsters/mon1/สไปรต์แอตลาสนักสู้ไบเกอร์จิบิ-7.png"
+      },
+      {
+        "name": "อะแทลัสสไปรต์นักสู้ข้างถนน 56 ท่า-3.png",
+        "relPath": "monsters/mon1/อะแทลัสสไปรต์นักสู้ข้างถนน 56 ท่า-3.png",
+        "url": "./assets/monsters/mon1/อะแทลัสสไปรต์นักสู้ข้างถนน 56 ท่า-3.png"
+      },
+      {
+        "name": "แผ่นสไปรต์นักสู้ข้างถนนไทย 56 ท่า-4.png",
+        "relPath": "monsters/mon1/แผ่นสไปรต์นักสู้ข้างถนนไทย 56 ท่า-4.png",
+        "url": "./assets/monsters/mon1/แผ่นสไปรต์นักสู้ข้างถนนไทย 56 ท่า-4.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า (1).png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า (1).png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า (1).png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า-1.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า-1.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า-1.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ข้างถนน 56 ท่า.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ถนน 56 ท่า-10.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ถนน 56 ท่า-10.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ถนน 56 ท่า-10.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ถนนไทย 8×7-9.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ถนนไทย 8×7-9.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ถนนไทย 8×7-9.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้โมฮอว์กสไตล์ชิบิ-6.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้โมฮอว์กสไตล์ชิบิ-6.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้โมฮอว์กสไตล์ชิบิ-6.png"
+      },
+      {
+        "name": "แอตลาสสไปรต์นักสู้ไทย 56 ท่า-11.png",
+        "relPath": "monsters/mon1/แอตลาสสไปรต์นักสู้ไทย 56 ท่า-11.png",
+        "url": "./assets/monsters/mon1/แอตลาสสไปรต์นักสู้ไทย 56 ท่า-11.png"
+      },
+      {
+        "name": "cast-hit.png",
+        "relPath": "bosses/purple-teacher/cast-hit.png",
+        "url": "./assets/bosses/purple-teacher/cast-hit.png"
+      },
+      {
+        "name": "idle.png",
+        "relPath": "bosses/purple-teacher/idle.png",
+        "url": "./assets/bosses/purple-teacher/idle.png"
+      },
+      {
+        "name": "run.png",
+        "relPath": "bosses/purple-teacher/run.png",
+        "url": "./assets/bosses/purple-teacher/run.png"
+      }
+    ],
+    "Pets": [
+      {
+        "name": "bird.png",
+        "relPath": "Pets/bird.png",
+        "url": "./assets/Pets/bird.png"
+      },
+      {
+        "name": "cat.png",
+        "relPath": "Pets/cat.png",
+        "url": "./assets/Pets/cat.png"
+      },
+      {
+        "name": "dog.png",
+        "relPath": "Pets/dog.png",
+        "url": "./assets/Pets/dog.png"
+      },
+      {
+        "name": "monkey.png",
+        "relPath": "Pets/monkey.png",
+        "url": "./assets/Pets/monkey.png"
+      },
+      {
+        "name": "rabbit.png",
+        "relPath": "Pets/rabbit.png",
+        "url": "./assets/Pets/rabbit.png"
+      },
+      {
+        "name": "turtle.png",
+        "relPath": "Pets/turtle.png",
+        "url": "./assets/Pets/turtle.png"
+      }
+    ],
+    "Stages": [
+      {
+        "name": "001.jpeg",
+        "relPath": "Stages/001.jpeg",
+        "url": "./assets/Stages/001.jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (24).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (24).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (24).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (25).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (25).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (25).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (26).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (26).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (26).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (27).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (27).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (27).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (28).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (28).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (28).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (29).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (29).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (29).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (30).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (30).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (30).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (31).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (31).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (31).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (32).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (32).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (32).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (33).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (33).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (33).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (34).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (34).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (34).jpeg"
+      },
+      {
+        "name": "Gemini_Generated_Image (35).jpeg",
+        "relPath": "Stages/Gemini_Generated_Image (35).jpeg",
+        "url": "./assets/Stages/Gemini_Generated_Image (35).jpeg"
+      },
+      {
+        "name": "basketball.webp",
+        "relPath": "maps/basketball.webp",
+        "url": "./assets/maps/basketball.webp"
+      },
+      {
+        "name": "canteen.webp",
+        "relPath": "maps/canteen.webp",
+        "url": "./assets/maps/canteen.webp"
+      },
+      {
+        "name": "classroom.webp",
+        "relPath": "maps/classroom.webp",
+        "url": "./assets/maps/classroom.webp"
+      },
+      {
+        "name": "library.webp",
+        "relPath": "maps/library.webp",
+        "url": "./assets/maps/library.webp"
+      },
+      {
+        "name": "roof.webp",
+        "relPath": "maps/roof.webp",
+        "url": "./assets/maps/roof.webp"
+      },
+      {
+        "name": "yard.webp",
+        "relPath": "maps/yard.webp",
+        "url": "./assets/maps/yard.webp"
+      },
+      {
+        "name": "basketball.png",
+        "relPath": "Stages/05-Stages/basketball.png",
+        "url": "./assets/Stages/05-Stages/basketball.png"
+      },
+      {
+        "name": "canteen.png",
+        "relPath": "Stages/05-Stages/canteen.png",
+        "url": "./assets/Stages/05-Stages/canteen.png"
+      },
+      {
+        "name": "classroom.png",
+        "relPath": "Stages/05-Stages/classroom.png",
+        "url": "./assets/Stages/05-Stages/classroom.png"
+      },
+      {
+        "name": "library.png",
+        "relPath": "Stages/05-Stages/library.png",
+        "url": "./assets/Stages/05-Stages/library.png"
+      },
+      {
+        "name": "roof.png",
+        "relPath": "Stages/05-Stages/roof.png",
+        "url": "./assets/Stages/05-Stages/roof.png"
+      },
+      {
+        "name": "yard.png",
+        "relPath": "Stages/05-Stages/yard.png",
+        "url": "./assets/Stages/05-Stages/yard.png"
+      },
+      {
+        "name": "yard-iso.jpg",
+        "relPath": "Stages/yard-iso.jpg",
+        "url": "./assets/Stages/yard-iso.jpg"
+      }
+    ],
+    "Stand": [
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/art/1.png",
+        "url": "./assets/teachers/Kru/art/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/art/2.png",
+        "url": "./assets/teachers/Kru/art/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/art/3.png",
+        "url": "./assets/teachers/Kru/art/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/art/4.png",
+        "url": "./assets/teachers/Kru/art/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/art/5.png",
+        "url": "./assets/teachers/Kru/art/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/art/6.png",
+        "url": "./assets/teachers/Kru/art/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/art/7.png",
+        "url": "./assets/teachers/Kru/art/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/art/8.png",
+        "url": "./assets/teachers/Kru/art/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/computer/1.png",
+        "url": "./assets/teachers/Kru/computer/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/computer/2.png",
+        "url": "./assets/teachers/Kru/computer/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/computer/3.png",
+        "url": "./assets/teachers/Kru/computer/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/computer/4.png",
+        "url": "./assets/teachers/Kru/computer/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/computer/5.png",
+        "url": "./assets/teachers/Kru/computer/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/computer/6.png",
+        "url": "./assets/teachers/Kru/computer/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/computer/7.png",
+        "url": "./assets/teachers/Kru/computer/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/computer/8.png",
+        "url": "./assets/teachers/Kru/computer/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/language/1.png",
+        "url": "./assets/teachers/Kru/language/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/language/2.png",
+        "url": "./assets/teachers/Kru/language/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/language/3.png",
+        "url": "./assets/teachers/Kru/language/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/language/4.png",
+        "url": "./assets/teachers/Kru/language/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/language/5.png",
+        "url": "./assets/teachers/Kru/language/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/language/6.png",
+        "url": "./assets/teachers/Kru/language/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/language/7.png",
+        "url": "./assets/teachers/Kru/language/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/language/8.png",
+        "url": "./assets/teachers/Kru/language/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/math/1.png",
+        "url": "./assets/teachers/Kru/math/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/math/2.png",
+        "url": "./assets/teachers/Kru/math/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/math/3.png",
+        "url": "./assets/teachers/Kru/math/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/math/4.png",
+        "url": "./assets/teachers/Kru/math/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/math/5.png",
+        "url": "./assets/teachers/Kru/math/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/math/6.png",
+        "url": "./assets/teachers/Kru/math/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/math/7.png",
+        "url": "./assets/teachers/Kru/math/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/math/8.png",
+        "url": "./assets/teachers/Kru/math/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/science/1.png",
+        "url": "./assets/teachers/Kru/science/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/science/2.png",
+        "url": "./assets/teachers/Kru/science/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/science/3.png",
+        "url": "./assets/teachers/Kru/science/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/science/4.png",
+        "url": "./assets/teachers/Kru/science/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/science/5.png",
+        "url": "./assets/teachers/Kru/science/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/science/6.png",
+        "url": "./assets/teachers/Kru/science/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/science/7.png",
+        "url": "./assets/teachers/Kru/science/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/science/8.png",
+        "url": "./assets/teachers/Kru/science/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/social/1.png",
+        "url": "./assets/teachers/Kru/social/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/social/2.png",
+        "url": "./assets/teachers/Kru/social/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/social/3.png",
+        "url": "./assets/teachers/Kru/social/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/social/4.png",
+        "url": "./assets/teachers/Kru/social/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/social/5.png",
+        "url": "./assets/teachers/Kru/social/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/social/6.png",
+        "url": "./assets/teachers/Kru/social/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/social/7.png",
+        "url": "./assets/teachers/Kru/social/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/social/8.png",
+        "url": "./assets/teachers/Kru/social/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/Sport/1.png",
+        "url": "./assets/teachers/Kru/Sport/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/Sport/2.png",
+        "url": "./assets/teachers/Kru/Sport/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/Sport/3.png",
+        "url": "./assets/teachers/Kru/Sport/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/Sport/4.png",
+        "url": "./assets/teachers/Kru/Sport/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/Sport/5.png",
+        "url": "./assets/teachers/Kru/Sport/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/Sport/6.png",
+        "url": "./assets/teachers/Kru/Sport/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/Sport/7.png",
+        "url": "./assets/teachers/Kru/Sport/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/Sport/8.png",
+        "url": "./assets/teachers/Kru/Sport/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/thai/1.png",
+        "url": "./assets/teachers/Kru/thai/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/thai/2.png",
+        "url": "./assets/teachers/Kru/thai/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/thai/3.png",
+        "url": "./assets/teachers/Kru/thai/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/thai/4.png",
+        "url": "./assets/teachers/Kru/thai/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/thai/5.png",
+        "url": "./assets/teachers/Kru/thai/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/thai/6.png",
+        "url": "./assets/teachers/Kru/thai/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/thai/7.png",
+        "url": "./assets/teachers/Kru/thai/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/thai/8.png",
+        "url": "./assets/teachers/Kru/thai/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "teachers/Kru/vines/1.png",
+        "url": "./assets/teachers/Kru/vines/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "teachers/Kru/vines/2.png",
+        "url": "./assets/teachers/Kru/vines/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "teachers/Kru/vines/3.png",
+        "url": "./assets/teachers/Kru/vines/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "teachers/Kru/vines/4.png",
+        "url": "./assets/teachers/Kru/vines/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "teachers/Kru/vines/5.png",
+        "url": "./assets/teachers/Kru/vines/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "teachers/Kru/vines/6.png",
+        "url": "./assets/teachers/Kru/vines/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "teachers/Kru/vines/7.png",
+        "url": "./assets/teachers/Kru/vines/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "teachers/Kru/vines/8.png",
+        "url": "./assets/teachers/Kru/vines/8.png"
+      },
+      {
+        "name": "art.png",
+        "relPath": "teachers/Kru power/art.png",
+        "url": "./assets/teachers/Kru power/art.png"
+      },
+      {
+        "name": "computer.png",
+        "relPath": "teachers/Kru power/computer.png",
+        "url": "./assets/teachers/Kru power/computer.png"
+      },
+      {
+        "name": "eng.jpeg",
+        "relPath": "teachers/Kru power/eng.jpeg",
+        "url": "./assets/teachers/Kru power/eng.jpeg"
+      },
+      {
+        "name": "math.png",
+        "relPath": "teachers/Kru power/math.png",
+        "url": "./assets/teachers/Kru power/math.png"
+      },
+      {
+        "name": "science.png",
+        "relPath": "teachers/Kru power/science.png",
+        "url": "./assets/teachers/Kru power/science.png"
+      },
+      {
+        "name": "social.jpeg",
+        "relPath": "teachers/Kru power/social.jpeg",
+        "url": "./assets/teachers/Kru power/social.jpeg"
+      },
+      {
+        "name": "sport.png",
+        "relPath": "teachers/Kru power/sport.png",
+        "url": "./assets/teachers/Kru power/sport.png"
+      },
+      {
+        "name": "thai.png",
+        "relPath": "teachers/Kru power/thai.png",
+        "url": "./assets/teachers/Kru power/thai.png"
+      },
+      {
+        "name": "vines.png",
+        "relPath": "teachers/Kru power/vines.png",
+        "url": "./assets/teachers/Kru power/vines.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/agriculture/1.png",
+        "url": "./assets/Stand/agriculture/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/agriculture/2.png",
+        "url": "./assets/Stand/agriculture/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/agriculture/3.png",
+        "url": "./assets/Stand/agriculture/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/agriculture/4.png",
+        "url": "./assets/Stand/agriculture/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/agriculture/5.png",
+        "url": "./assets/Stand/agriculture/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/agriculture/6.png",
+        "url": "./assets/Stand/agriculture/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/agriculture/7.png",
+        "url": "./assets/Stand/agriculture/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/agriculture/8.png",
+        "url": "./assets/Stand/agriculture/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/art/1.png",
+        "url": "./assets/Stand/art/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/art/2.png",
+        "url": "./assets/Stand/art/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/art/3.png",
+        "url": "./assets/Stand/art/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/art/4.png",
+        "url": "./assets/Stand/art/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/art/5.png",
+        "url": "./assets/Stand/art/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/art/6.png",
+        "url": "./assets/Stand/art/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/art/7.png",
+        "url": "./assets/Stand/art/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/art/8.png",
+        "url": "./assets/Stand/art/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/boss/1.png",
+        "url": "./assets/Stand/boss/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/boss/2.png",
+        "url": "./assets/Stand/boss/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/boss/3.png",
+        "url": "./assets/Stand/boss/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/boss/4.png",
+        "url": "./assets/Stand/boss/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/boss/5.png",
+        "url": "./assets/Stand/boss/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/boss/6.png",
+        "url": "./assets/Stand/boss/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/boss/7.png",
+        "url": "./assets/Stand/boss/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/boss/8.png",
+        "url": "./assets/Stand/boss/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/computer/1.png",
+        "url": "./assets/Stand/computer/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/computer/2.png",
+        "url": "./assets/Stand/computer/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/computer/3.png",
+        "url": "./assets/Stand/computer/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/computer/4.png",
+        "url": "./assets/Stand/computer/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/computer/5.png",
+        "url": "./assets/Stand/computer/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/computer/6.png",
+        "url": "./assets/Stand/computer/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/computer/7.png",
+        "url": "./assets/Stand/computer/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/computer/8.png",
+        "url": "./assets/Stand/computer/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/language/1.png",
+        "url": "./assets/Stand/language/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/language/2.png",
+        "url": "./assets/Stand/language/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/language/3.png",
+        "url": "./assets/Stand/language/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/language/4.png",
+        "url": "./assets/Stand/language/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/language/5.png",
+        "url": "./assets/Stand/language/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/language/6.png",
+        "url": "./assets/Stand/language/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/language/7.png",
+        "url": "./assets/Stand/language/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/language/8.png",
+        "url": "./assets/Stand/language/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/math/1.png",
+        "url": "./assets/Stand/math/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/math/2.png",
+        "url": "./assets/Stand/math/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/math/3.png",
+        "url": "./assets/Stand/math/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/math/4.png",
+        "url": "./assets/Stand/math/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/math/5.png",
+        "url": "./assets/Stand/math/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/math/6.png",
+        "url": "./assets/Stand/math/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/math/7.png",
+        "url": "./assets/Stand/math/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/math/8.png",
+        "url": "./assets/Stand/math/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/pe/1.png",
+        "url": "./assets/Stand/pe/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/pe/2.png",
+        "url": "./assets/Stand/pe/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/pe/3.png",
+        "url": "./assets/Stand/pe/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/pe/4.png",
+        "url": "./assets/Stand/pe/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/pe/5.png",
+        "url": "./assets/Stand/pe/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/pe/6.png",
+        "url": "./assets/Stand/pe/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/pe/7.png",
+        "url": "./assets/Stand/pe/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/pe/8.png",
+        "url": "./assets/Stand/pe/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/science/1.png",
+        "url": "./assets/Stand/science/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/science/2.png",
+        "url": "./assets/Stand/science/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/science/3.png",
+        "url": "./assets/Stand/science/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/science/4.png",
+        "url": "./assets/Stand/science/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/science/5.png",
+        "url": "./assets/Stand/science/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/science/6.png",
+        "url": "./assets/Stand/science/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/science/7.png",
+        "url": "./assets/Stand/science/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/science/8.png",
+        "url": "./assets/Stand/science/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/social/1.png",
+        "url": "./assets/Stand/social/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/social/2.png",
+        "url": "./assets/Stand/social/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/social/3.png",
+        "url": "./assets/Stand/social/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/social/4.png",
+        "url": "./assets/Stand/social/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/social/5.png",
+        "url": "./assets/Stand/social/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/social/6.png",
+        "url": "./assets/Stand/social/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/social/7.png",
+        "url": "./assets/Stand/social/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/social/8.png",
+        "url": "./assets/Stand/social/8.png"
+      },
+      {
+        "name": "1.png",
+        "relPath": "Stand/thai/1.png",
+        "url": "./assets/Stand/thai/1.png"
+      },
+      {
+        "name": "2.png",
+        "relPath": "Stand/thai/2.png",
+        "url": "./assets/Stand/thai/2.png"
+      },
+      {
+        "name": "3.png",
+        "relPath": "Stand/thai/3.png",
+        "url": "./assets/Stand/thai/3.png"
+      },
+      {
+        "name": "4.png",
+        "relPath": "Stand/thai/4.png",
+        "url": "./assets/Stand/thai/4.png"
+      },
+      {
+        "name": "5.png",
+        "relPath": "Stand/thai/5.png",
+        "url": "./assets/Stand/thai/5.png"
+      },
+      {
+        "name": "6.png",
+        "relPath": "Stand/thai/6.png",
+        "url": "./assets/Stand/thai/6.png"
+      },
+      {
+        "name": "7.png",
+        "relPath": "Stand/thai/7.png",
+        "url": "./assets/Stand/thai/7.png"
+      },
+      {
+        "name": "8.png",
+        "relPath": "Stand/thai/8.png",
+        "url": "./assets/Stand/thai/8.png"
+      }
+    ],
+    "Stones": [
+      {
+        "name": "neutral-0.png",
+        "relPath": "Stones/alternates/neutral-0.png",
+        "url": "./assets/Stones/alternates/neutral-0.png"
+      },
+      {
+        "name": "neutral-2.png",
+        "relPath": "Stones/alternates/neutral-2.png",
+        "url": "./assets/Stones/alternates/neutral-2.png"
+      },
+      {
+        "name": "neutral-3.png",
+        "relPath": "Stones/alternates/neutral-3.png",
+        "url": "./assets/Stones/alternates/neutral-3.png"
+      },
+      {
+        "name": "neutral-0.png",
+        "relPath": "Stones/neutral-0.png",
+        "url": "./assets/Stones/neutral-0.png"
+      },
+      {
+        "name": "neutral-2.png",
+        "relPath": "Stones/neutral-2.png",
+        "url": "./assets/Stones/neutral-2.png"
+      },
+      {
+        "name": "neutral-3.png",
+        "relPath": "Stones/neutral-3.png",
+        "url": "./assets/Stones/neutral-3.png"
+      },
+      {
+        "name": "stone-dark-0.png",
+        "relPath": "Stones/stone-dark-0.png",
+        "url": "./assets/Stones/stone-dark-0.png"
+      },
+      {
+        "name": "stone-dark-1.png",
+        "relPath": "Stones/stone-dark-1.png",
+        "url": "./assets/Stones/stone-dark-1.png"
+      },
+      {
+        "name": "stone-dark-2.png",
+        "relPath": "Stones/stone-dark-2.png",
+        "url": "./assets/Stones/stone-dark-2.png"
+      },
+      {
+        "name": "stone-dark-3.png",
+        "relPath": "Stones/stone-dark-3.png",
+        "url": "./assets/Stones/stone-dark-3.png"
+      },
+      {
+        "name": "stone-earth-0.png",
+        "relPath": "Stones/stone-earth-0.png",
+        "url": "./assets/Stones/stone-earth-0.png"
+      },
+      {
+        "name": "stone-earth-1.png",
+        "relPath": "Stones/stone-earth-1.png",
+        "url": "./assets/Stones/stone-earth-1.png"
+      },
+      {
+        "name": "stone-earth-2.png",
+        "relPath": "Stones/stone-earth-2.png",
+        "url": "./assets/Stones/stone-earth-2.png"
+      },
+      {
+        "name": "stone-earth-3.png",
+        "relPath": "Stones/stone-earth-3.png",
+        "url": "./assets/Stones/stone-earth-3.png"
+      },
+      {
+        "name": "stone-fire-0.png",
+        "relPath": "Stones/stone-fire-0.png",
+        "url": "./assets/Stones/stone-fire-0.png"
+      },
+      {
+        "name": "stone-fire-1.png",
+        "relPath": "Stones/stone-fire-1.png",
+        "url": "./assets/Stones/stone-fire-1.png"
+      },
+      {
+        "name": "stone-fire-2.png",
+        "relPath": "Stones/stone-fire-2.png",
+        "url": "./assets/Stones/stone-fire-2.png"
+      },
+      {
+        "name": "stone-fire-3.png",
+        "relPath": "Stones/stone-fire-3.png",
+        "url": "./assets/Stones/stone-fire-3.png"
+      },
+      {
+        "name": "stone-light-0.png",
+        "relPath": "Stones/stone-light-0.png",
+        "url": "./assets/Stones/stone-light-0.png"
+      },
+      {
+        "name": "stone-light-1.png",
+        "relPath": "Stones/stone-light-1.png",
+        "url": "./assets/Stones/stone-light-1.png"
+      },
+      {
+        "name": "stone-light-2.png",
+        "relPath": "Stones/stone-light-2.png",
+        "url": "./assets/Stones/stone-light-2.png"
+      },
+      {
+        "name": "stone-light-3.png",
+        "relPath": "Stones/stone-light-3.png",
+        "url": "./assets/Stones/stone-light-3.png"
+      },
+      {
+        "name": "stone-neutral.png",
+        "relPath": "Stones/stone-neutral.png",
+        "url": "./assets/Stones/stone-neutral.png"
+      },
+      {
+        "name": "stone-water-0.png",
+        "relPath": "Stones/stone-water-0.png",
+        "url": "./assets/Stones/stone-water-0.png"
+      },
+      {
+        "name": "stone-water-1.png",
+        "relPath": "Stones/stone-water-1.png",
+        "url": "./assets/Stones/stone-water-1.png"
+      },
+      {
+        "name": "stone-water-2.png",
+        "relPath": "Stones/stone-water-2.png",
+        "url": "./assets/Stones/stone-water-2.png"
+      },
+      {
+        "name": "stone-water-3.png",
+        "relPath": "Stones/stone-water-3.png",
+        "url": "./assets/Stones/stone-water-3.png"
+      },
+      {
+        "name": "stone-wind-0.png",
+        "relPath": "Stones/stone-wind-0.png",
+        "url": "./assets/Stones/stone-wind-0.png"
+      },
+      {
+        "name": "stone-wind-1.png",
+        "relPath": "Stones/stone-wind-1.png",
+        "url": "./assets/Stones/stone-wind-1.png"
+      },
+      {
+        "name": "stone-wind-2.png",
+        "relPath": "Stones/stone-wind-2.png",
+        "url": "./assets/Stones/stone-wind-2.png"
+      },
+      {
+        "name": "stone-wind-3.png",
+        "relPath": "Stones/stone-wind-3.png",
+        "url": "./assets/Stones/stone-wind-3.png"
+      },
+      {
+        "name": "stone-dark-0.png",
+        "relPath": "Stones/assets/items/stones/stone-dark-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-dark-0.png"
+      },
+      {
+        "name": "stone-dark-1.png",
+        "relPath": "Stones/assets/items/stones/stone-dark-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-dark-1.png"
+      },
+      {
+        "name": "stone-dark-2.png",
+        "relPath": "Stones/assets/items/stones/stone-dark-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-dark-2.png"
+      },
+      {
+        "name": "stone-dark-3.png",
+        "relPath": "Stones/assets/items/stones/stone-dark-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-dark-3.png"
+      },
+      {
+        "name": "stone-earth-0.png",
+        "relPath": "Stones/assets/items/stones/stone-earth-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-earth-0.png"
+      },
+      {
+        "name": "stone-earth-1.png",
+        "relPath": "Stones/assets/items/stones/stone-earth-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-earth-1.png"
+      },
+      {
+        "name": "stone-earth-2.png",
+        "relPath": "Stones/assets/items/stones/stone-earth-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-earth-2.png"
+      },
+      {
+        "name": "stone-earth-3.png",
+        "relPath": "Stones/assets/items/stones/stone-earth-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-earth-3.png"
+      },
+      {
+        "name": "stone-fire-0.png",
+        "relPath": "Stones/assets/items/stones/stone-fire-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-fire-0.png"
+      },
+      {
+        "name": "stone-fire-1.png",
+        "relPath": "Stones/assets/items/stones/stone-fire-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-fire-1.png"
+      },
+      {
+        "name": "stone-fire-2.png",
+        "relPath": "Stones/assets/items/stones/stone-fire-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-fire-2.png"
+      },
+      {
+        "name": "stone-fire-3.png",
+        "relPath": "Stones/assets/items/stones/stone-fire-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-fire-3.png"
+      },
+      {
+        "name": "stone-light-0.png",
+        "relPath": "Stones/assets/items/stones/stone-light-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-light-0.png"
+      },
+      {
+        "name": "stone-light-1.png",
+        "relPath": "Stones/assets/items/stones/stone-light-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-light-1.png"
+      },
+      {
+        "name": "stone-light-2.png",
+        "relPath": "Stones/assets/items/stones/stone-light-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-light-2.png"
+      },
+      {
+        "name": "stone-light-3.png",
+        "relPath": "Stones/assets/items/stones/stone-light-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-light-3.png"
+      },
+      {
+        "name": "stone-neutral.png",
+        "relPath": "Stones/assets/items/stones/stone-neutral.png",
+        "url": "./assets/Stones/assets/items/stones/stone-neutral.png"
+      },
+      {
+        "name": "stone-water-0.png",
+        "relPath": "Stones/assets/items/stones/stone-water-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-water-0.png"
+      },
+      {
+        "name": "stone-water-1.png",
+        "relPath": "Stones/assets/items/stones/stone-water-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-water-1.png"
+      },
+      {
+        "name": "stone-water-2.png",
+        "relPath": "Stones/assets/items/stones/stone-water-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-water-2.png"
+      },
+      {
+        "name": "stone-water-3.png",
+        "relPath": "Stones/assets/items/stones/stone-water-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-water-3.png"
+      },
+      {
+        "name": "stone-wind-0.png",
+        "relPath": "Stones/assets/items/stones/stone-wind-0.png",
+        "url": "./assets/Stones/assets/items/stones/stone-wind-0.png"
+      },
+      {
+        "name": "stone-wind-1.png",
+        "relPath": "Stones/assets/items/stones/stone-wind-1.png",
+        "url": "./assets/Stones/assets/items/stones/stone-wind-1.png"
+      },
+      {
+        "name": "stone-wind-2.png",
+        "relPath": "Stones/assets/items/stones/stone-wind-2.png",
+        "url": "./assets/Stones/assets/items/stones/stone-wind-2.png"
+      },
+      {
+        "name": "stone-wind-3.png",
+        "relPath": "Stones/assets/items/stones/stone-wind-3.png",
+        "url": "./assets/Stones/assets/items/stones/stone-wind-3.png"
+      }
+    ],
+    "Weapons": [
+      {
+        "name": "archer-1.png",
+        "relPath": "Weapons/archer-1.png",
+        "url": "./assets/Weapons/archer-1.png"
+      },
+      {
+        "name": "archer-2.png",
+        "relPath": "Weapons/archer-2.png",
+        "url": "./assets/Weapons/archer-2.png"
+      },
+      {
+        "name": "archer-3.png",
+        "relPath": "Weapons/archer-3.png",
+        "url": "./assets/Weapons/archer-3.png"
+      },
+      {
+        "name": "archer-4.png",
+        "relPath": "Weapons/archer-4.png",
+        "url": "./assets/Weapons/archer-4.png"
+      },
+      {
+        "name": "bag-shield.webp",
+        "relPath": "Weapons/bag-shield.webp",
+        "url": "./assets/Weapons/bag-shield.webp"
+      },
+      {
+        "name": "baseball.webp",
+        "relPath": "Weapons/baseball.webp",
+        "url": "./assets/Weapons/baseball.webp"
+      },
+      {
+        "name": "bow.webp",
+        "relPath": "Weapons/bow.webp",
+        "url": "./assets/Weapons/bow.webp"
+      },
+      {
+        "name": "broom.webp",
+        "relPath": "Weapons/broom.webp",
+        "url": "./assets/Weapons/broom.webp"
+      },
+      {
+        "name": "cane.webp",
+        "relPath": "Weapons/cane.webp",
+        "url": "./assets/Weapons/cane.webp"
+      },
+      {
+        "name": "certificate.webp",
+        "relPath": "Weapons/certificate.webp",
+        "url": "./assets/Weapons/certificate.webp"
+      },
+      {
+        "name": "exam.webp",
+        "relPath": "Weapons/exam.webp",
+        "url": "./assets/Weapons/exam.webp"
+      },
+      {
+        "name": "folder.webp",
+        "relPath": "Weapons/folder.webp",
+        "url": "./assets/Weapons/folder.webp"
+      },
+      {
+        "name": "lid.webp",
+        "relPath": "Weapons/lid.webp",
+        "url": "./assets/Weapons/lid.webp"
+      },
+      {
+        "name": "mage-1.png",
+        "relPath": "Weapons/mage-1.png",
+        "url": "./assets/Weapons/mage-1.png"
+      },
+      {
+        "name": "mage-2.png",
+        "relPath": "Weapons/mage-2.png",
+        "url": "./assets/Weapons/mage-2.png"
+      },
+      {
+        "name": "mage-3.png",
+        "relPath": "Weapons/mage-3.png",
+        "url": "./assets/Weapons/mage-3.png"
+      },
+      {
+        "name": "mage-4.png",
+        "relPath": "Weapons/mage-4.png",
+        "url": "./assets/Weapons/mage-4.png"
+      },
+      {
+        "name": "ruler.webp",
+        "relPath": "Weapons/ruler.webp",
+        "url": "./assets/Weapons/ruler.webp"
+      },
+      {
+        "name": "sling.webp",
+        "relPath": "Weapons/sling.webp",
+        "url": "./assets/Weapons/sling.webp"
+      },
+      {
+        "name": "study.webp",
+        "relPath": "Weapons/study.webp",
+        "url": "./assets/Weapons/study.webp"
+      },
+      {
+        "name": "sword-1.png",
+        "relPath": "Weapons/sword-1.png",
+        "url": "./assets/Weapons/sword-1.png"
+      },
+      {
+        "name": "sword-2.png",
+        "relPath": "Weapons/sword-2.png",
+        "url": "./assets/Weapons/sword-2.png"
+      },
+      {
+        "name": "sword-3.png",
+        "relPath": "Weapons/sword-3.png",
+        "url": "./assets/Weapons/sword-3.png"
+      },
+      {
+        "name": "sword-4.png",
+        "relPath": "Weapons/sword-4.png",
+        "url": "./assets/Weapons/sword-4.png"
+      },
+      {
+        "name": "tank-1.png",
+        "relPath": "Weapons/tank-1.png",
+        "url": "./assets/Weapons/tank-1.png"
+      },
+      {
+        "name": "tank-2.png",
+        "relPath": "Weapons/tank-2.png",
+        "url": "./assets/Weapons/tank-2.png"
+      },
+      {
+        "name": "tank-3.png",
+        "relPath": "Weapons/tank-3.png",
+        "url": "./assets/Weapons/tank-3.png"
+      },
+      {
+        "name": "tank-4.png",
+        "relPath": "Weapons/tank-4.png",
+        "url": "./assets/Weapons/tank-4.png"
+      },
+      {
+        "name": "wbag-shield.webp",
+        "relPath": "Weapons/wbag-shield.webp",
+        "url": "./assets/Weapons/wbag-shield.webp"
+      },
+      {
+        "name": "wbaseball.webp",
+        "relPath": "Weapons/wbaseball.webp",
+        "url": "./assets/Weapons/wbaseball.webp"
+      },
+      {
+        "name": "wbow.webp",
+        "relPath": "Weapons/wbow.webp",
+        "url": "./assets/Weapons/wbow.webp"
+      },
+      {
+        "name": "wbroom.webp",
+        "relPath": "Weapons/wbroom.webp",
+        "url": "./assets/Weapons/wbroom.webp"
+      },
+      {
+        "name": "wcane.webp",
+        "relPath": "Weapons/wcane.webp",
+        "url": "./assets/Weapons/wcane.webp"
+      },
+      {
+        "name": "wcertificate.webp",
+        "relPath": "Weapons/wcertificate.webp",
+        "url": "./assets/Weapons/wcertificate.webp"
+      },
+      {
+        "name": "wexam.webp",
+        "relPath": "Weapons/wexam.webp",
+        "url": "./assets/Weapons/wexam.webp"
+      },
+      {
+        "name": "wfolder.webp",
+        "relPath": "Weapons/wfolder.webp",
+        "url": "./assets/Weapons/wfolder.webp"
+      },
+      {
+        "name": "wlid.webp",
+        "relPath": "Weapons/wlid.webp",
+        "url": "./assets/Weapons/wlid.webp"
+      },
+      {
+        "name": "wruler.webp",
+        "relPath": "Weapons/wruler.webp",
+        "url": "./assets/Weapons/wruler.webp"
+      },
+      {
+        "name": "wsling.webp",
+        "relPath": "Weapons/wsling.webp",
+        "url": "./assets/Weapons/wsling.webp"
+      },
+      {
+        "name": "wstudy.webp",
+        "relPath": "Weapons/wstudy.webp",
+        "url": "./assets/Weapons/wstudy.webp"
+      }
+    ],
+    "Players": [
+      {
+        "name": "actions.png",
+        "relPath": "characters/acher/actions.png",
+        "url": "./assets/characters/acher/actions.png"
+      },
+      {
+        "name": "idle-fall.png",
+        "relPath": "characters/acher/idle-fall.png",
+        "url": "./assets/characters/acher/idle-fall.png"
+      },
+      {
+        "name": "run.png",
+        "relPath": "characters/acher/run.png",
+        "url": "./assets/characters/acher/run.png"
+      },
+      {
+        "name": "walk.png",
+        "relPath": "characters/acher/walk.png",
+        "url": "./assets/characters/acher/walk.png"
+      },
+      {
+        "name": "actors.webp",
+        "relPath": "characters/actors.webp",
+        "url": "./assets/characters/actors.webp"
+      },
+      {
+        "name": "attack.png",
+        "relPath": "characters/fighter/attack.png",
+        "url": "./assets/characters/fighter/attack.png"
+      },
+      {
+        "name": "charge-hit.png",
+        "relPath": "characters/fighter/charge-hit.png",
+        "url": "./assets/characters/fighter/charge-hit.png"
+      },
+      {
+        "name": "idle.png",
+        "relPath": "characters/fighter/idle.png",
+        "url": "./assets/characters/fighter/idle.png"
+      },
+      {
+        "name": "jump-fall.png",
+        "relPath": "characters/fighter/jump-fall.png",
+        "url": "./assets/characters/fighter/jump-fall.png"
+      },
+      {
+        "name": "run-legacy.png",
+        "relPath": "characters/fighter/run-legacy.png",
+        "url": "./assets/characters/fighter/run-legacy.png"
+      },
+      {
+        "name": "run-reserve.png",
+        "relPath": "characters/fighter/run-reserve.png",
+        "url": "./assets/characters/fighter/run-reserve.png"
+      },
+      {
+        "name": "run.png",
+        "relPath": "characters/fighter/run.png",
+        "url": "./assets/characters/fighter/run.png"
+      },
+      {
+        "name": "walk.png",
+        "relPath": "characters/fighter/walk.png",
+        "url": "./assets/characters/fighter/walk.png"
+      },
+      {
+        "name": "fighter.webp",
+        "relPath": "characters/fighter.webp",
+        "url": "./assets/characters/fighter.webp"
+      },
+      {
+        "name": "idle.webp",
+        "relPath": "characters/idle.webp",
+        "url": "./assets/characters/idle.webp"
+      },
+      {
+        "name": "actions.png",
+        "relPath": "characters/mage/actions.png",
+        "url": "./assets/characters/mage/actions.png"
+      },
+      {
+        "name": "idle-fall.png",
+        "relPath": "characters/mage/idle-fall.png",
+        "url": "./assets/characters/mage/idle-fall.png"
+      },
+      {
+        "name": "run.png",
+        "relPath": "characters/mage/run.png",
+        "url": "./assets/characters/mage/run.png"
+      },
+      {
+        "name": "walk.png",
+        "relPath": "characters/mage/walk.png",
+        "url": "./assets/characters/mage/walk.png"
+      },
+      {
+        "name": "acher attack.png",
+        "relPath": "characters/player/acher attack.png",
+        "url": "./assets/characters/player/acher attack.png"
+      },
+      {
+        "name": "acher dash.png",
+        "relPath": "characters/player/acher dash.png",
+        "url": "./assets/characters/player/acher dash.png"
+      },
+      {
+        "name": "acher hurt.png",
+        "relPath": "characters/player/acher hurt.png",
+        "url": "./assets/characters/player/acher hurt.png"
+      },
+      {
+        "name": "acher idle.png",
+        "relPath": "characters/player/acher idle.png",
+        "url": "./assets/characters/player/acher idle.png"
+      },
+      {
+        "name": "acher jump.png",
+        "relPath": "characters/player/acher jump.png",
+        "url": "./assets/characters/player/acher jump.png"
+      },
+      {
+        "name": "acher run.png",
+        "relPath": "characters/player/acher run.png",
+        "url": "./assets/characters/player/acher run.png"
+      },
+      {
+        "name": "acher walk.png",
+        "relPath": "characters/player/acher walk.png",
+        "url": "./assets/characters/player/acher walk.png"
+      },
+      {
+        "name": "fighter attack.png",
+        "relPath": "characters/player/fighter attack.png",
+        "url": "./assets/characters/player/fighter attack.png"
+      },
+      {
+        "name": "fighter dash.png",
+        "relPath": "characters/player/fighter dash.png",
+        "url": "./assets/characters/player/fighter dash.png"
+      },
+      {
+        "name": "fighter hurt.png",
+        "relPath": "characters/player/fighter hurt.png",
+        "url": "./assets/characters/player/fighter hurt.png"
+      },
+      {
+        "name": "fighter idle.png",
+        "relPath": "characters/player/fighter idle.png",
+        "url": "./assets/characters/player/fighter idle.png"
+      },
+      {
+        "name": "fighter jump.png",
+        "relPath": "characters/player/fighter jump.png",
+        "url": "./assets/characters/player/fighter jump.png"
+      },
+      {
+        "name": "fighter run.png",
+        "relPath": "characters/player/fighter run.png",
+        "url": "./assets/characters/player/fighter run.png"
+      },
+      {
+        "name": "fighter walk.png",
+        "relPath": "characters/player/fighter walk.png",
+        "url": "./assets/characters/player/fighter walk.png"
+      },
+      {
+        "name": "mage attack.png",
+        "relPath": "characters/player/mage attack.png",
+        "url": "./assets/characters/player/mage attack.png"
+      },
+      {
+        "name": "mage dash.png",
+        "relPath": "characters/player/mage dash.png",
+        "url": "./assets/characters/player/mage dash.png"
+      },
+      {
+        "name": "mage hurt.png",
+        "relPath": "characters/player/mage hurt.png",
+        "url": "./assets/characters/player/mage hurt.png"
+      },
+      {
+        "name": "mage idle.png",
+        "relPath": "characters/player/mage idle.png",
+        "url": "./assets/characters/player/mage idle.png"
+      },
+      {
+        "name": "mage jump.png",
+        "relPath": "characters/player/mage jump.png",
+        "url": "./assets/characters/player/mage jump.png"
+      },
+      {
+        "name": "mage run.png",
+        "relPath": "characters/player/mage run.png",
+        "url": "./assets/characters/player/mage run.png"
+      },
+      {
+        "name": "mage walk.png",
+        "relPath": "characters/player/mage walk.png",
+        "url": "./assets/characters/player/mage walk.png"
+      },
+      {
+        "name": "tank attack.png",
+        "relPath": "characters/player/tank attack.png",
+        "url": "./assets/characters/player/tank attack.png"
+      },
+      {
+        "name": "tank dash.png",
+        "relPath": "characters/player/tank dash.png",
+        "url": "./assets/characters/player/tank dash.png"
+      },
+      {
+        "name": "tank hurt.png",
+        "relPath": "characters/player/tank hurt.png",
+        "url": "./assets/characters/player/tank hurt.png"
+      },
+      {
+        "name": "tank idle.png",
+        "relPath": "characters/player/tank idle.png",
+        "url": "./assets/characters/player/tank idle.png"
+      },
+      {
+        "name": "tank jump.png",
+        "relPath": "characters/player/tank jump.png",
+        "url": "./assets/characters/player/tank jump.png"
+      },
+      {
+        "name": "tank run.png",
+        "relPath": "characters/player/tank run.png",
+        "url": "./assets/characters/player/tank run.png"
+      },
+      {
+        "name": "tank walk.png",
+        "relPath": "characters/player/tank walk.png",
+        "url": "./assets/characters/player/tank walk.png"
+      },
+      {
+        "name": "poses.webp",
+        "relPath": "characters/poses.webp",
+        "url": "./assets/characters/poses.webp"
+      },
+      {
+        "name": "roster.webp",
+        "relPath": "characters/roster.webp",
+        "url": "./assets/characters/roster.webp"
+      },
+      {
+        "name": "run.webp",
+        "relPath": "characters/run.webp",
+        "url": "./assets/characters/run.webp"
+      },
+      {
+        "name": "actions.png",
+        "relPath": "characters/tank/actions.png",
+        "url": "./assets/characters/tank/actions.png"
+      },
+      {
+        "name": "idle-fall.png",
+        "relPath": "characters/tank/idle-fall.png",
+        "url": "./assets/characters/tank/idle-fall.png"
+      },
+      {
+        "name": "run.png",
+        "relPath": "characters/tank/run.png",
+        "url": "./assets/characters/tank/run.png"
+      },
+      {
+        "name": "walk.png",
+        "relPath": "characters/tank/walk.png",
+        "url": "./assets/characters/tank/walk.png"
+      },
+      {
+        "name": "walk.webp",
+        "relPath": "characters/walk.webp",
+        "url": "./assets/characters/walk.webp"
+      }
+    ],
+    "Terrain": [],
+    "UI": [
+      {
+        "name": "attack.webp",
+        "relPath": "UI/attack.webp",
+        "url": "./assets/UI/attack.webp"
+      },
+      {
+        "name": "banner.webp",
+        "relPath": "UI/banner.webp",
+        "url": "./assets/UI/banner.webp"
+      },
+      {
+        "name": "brown.webp",
+        "relPath": "UI/brown.webp",
+        "url": "./assets/UI/brown.webp"
+      },
+      {
+        "name": "duel.webp",
+        "relPath": "UI/duel.webp",
+        "url": "./assets/UI/duel.webp"
+      },
+      {
+        "name": "g0.webp",
+        "relPath": "UI/g0.webp",
+        "url": "./assets/UI/g0.webp"
+      },
+      {
+        "name": "g1.webp",
+        "relPath": "UI/g1.webp",
+        "url": "./assets/UI/g1.webp"
+      },
+      {
+        "name": "g2.webp",
+        "relPath": "UI/g2.webp",
+        "url": "./assets/UI/g2.webp"
+      },
+      {
+        "name": "g3.webp",
+        "relPath": "UI/g3.webp",
+        "url": "./assets/UI/g3.webp"
+      },
+      {
+        "name": "gold.webp",
+        "relPath": "UI/gold.webp",
+        "url": "./assets/UI/gold.webp"
+      },
+      {
+        "name": "green.webp",
+        "relPath": "UI/green.webp",
+        "url": "./assets/UI/green.webp"
+      },
+      {
+        "name": "joy.webp",
+        "relPath": "UI/joy.webp",
+        "url": "./assets/UI/joy.webp"
+      },
+      {
+        "name": "jump.webp",
+        "relPath": "UI/jump.webp",
+        "url": "./assets/UI/jump.webp"
+      },
+      {
+        "name": "locked.webp",
+        "relPath": "UI/locked.webp",
+        "url": "./assets/UI/locked.webp"
+      },
+      {
+        "name": "logo.webp",
+        "relPath": "UI/logo.webp",
+        "url": "./assets/UI/logo.webp"
+      },
+      {
+        "name": "stand.webp",
+        "relPath": "UI/stand.webp",
+        "url": "./assets/UI/stand.webp"
+      },
+      {
+        "name": "thumb.webp",
+        "relPath": "UI/thumb.webp",
+        "url": "./assets/UI/thumb.webp"
+      },
+      {
+        "name": "ui-banner-wings.webp",
+        "relPath": "UI/ui-banner-wings.webp",
+        "url": "./assets/UI/ui-banner-wings.webp"
+      },
+      {
+        "name": "ui-banner-wood.webp",
+        "relPath": "UI/ui-banner-wood.webp",
+        "url": "./assets/UI/ui-banner-wood.webp"
+      },
+      {
+        "name": "ui-btn-green.webp",
+        "relPath": "UI/ui-btn-green.webp",
+        "url": "./assets/UI/ui-btn-green.webp"
+      },
+      {
+        "name": "ui-btn-red.webp",
+        "relPath": "UI/ui-btn-red.webp",
+        "url": "./assets/UI/ui-btn-red.webp"
+      },
+      {
+        "name": "ui-panel-wood.webp",
+        "relPath": "UI/ui-panel-wood.webp",
+        "url": "./assets/UI/ui-panel-wood.webp"
+      },
+      {
+        "name": "uiattack.webp",
+        "relPath": "UI/uiattack.webp",
+        "url": "./assets/UI/uiattack.webp"
+      },
+      {
+        "name": "uibanner.webp",
+        "relPath": "UI/uibanner.webp",
+        "url": "./assets/UI/uibanner.webp"
+      },
+      {
+        "name": "uibrown.webp",
+        "relPath": "UI/uibrown.webp",
+        "url": "./assets/UI/uibrown.webp"
+      },
+      {
+        "name": "uig0.webp",
+        "relPath": "UI/uig0.webp",
+        "url": "./assets/UI/uig0.webp"
+      },
+      {
+        "name": "uig1.webp",
+        "relPath": "UI/uig1.webp",
+        "url": "./assets/UI/uig1.webp"
+      },
+      {
+        "name": "uig2.webp",
+        "relPath": "UI/uig2.webp",
+        "url": "./assets/UI/uig2.webp"
+      },
+      {
+        "name": "uig3.webp",
+        "relPath": "UI/uig3.webp",
+        "url": "./assets/UI/uig3.webp"
+      },
+      {
+        "name": "uigold.webp",
+        "relPath": "UI/uigold.webp",
+        "url": "./assets/UI/uigold.webp"
+      },
+      {
+        "name": "uigreen.webp",
+        "relPath": "UI/uigreen.webp",
+        "url": "./assets/UI/uigreen.webp"
+      },
+      {
+        "name": "uijoy.webp",
+        "relPath": "UI/uijoy.webp",
+        "url": "./assets/UI/uijoy.webp"
+      },
+      {
+        "name": "uijump.webp",
+        "relPath": "UI/uijump.webp",
+        "url": "./assets/UI/uijump.webp"
+      },
+      {
+        "name": "uistand.webp",
+        "relPath": "UI/uistand.webp",
+        "url": "./assets/UI/uistand.webp"
+      },
+      {
+        "name": "uithumb.webp",
+        "relPath": "UI/uithumb.webp",
+        "url": "./assets/UI/uithumb.webp"
+      },
+      {
+        "name": "uiwood.webp",
+        "relPath": "UI/uiwood.webp",
+        "url": "./assets/UI/uiwood.webp"
+      },
+      {
+        "name": "wood.webp",
+        "relPath": "UI/wood.webp",
+        "url": "./assets/UI/wood.webp"
+      },
+      {
+        "name": "btn-attack-cancel.png",
+        "relPath": "UI/btn-attack-cancel.png",
+        "url": "./assets/UI/btn-attack-cancel.png"
+      },
+      {
+        "name": "btn-attack-go.png",
+        "relPath": "UI/btn-attack-go.png",
+        "url": "./assets/UI/btn-attack-go.png"
+      },
+      {
+        "name": "btn-endturn.png",
+        "relPath": "UI/btn-endturn.png",
+        "url": "./assets/UI/btn-endturn.png"
+      },
+      {
+        "name": "btn-exit.png",
+        "relPath": "UI/btn-exit.png",
+        "url": "./assets/UI/btn-exit.png"
+      },
+      {
+        "name": "btn-item.png",
+        "relPath": "UI/btn-item.png",
+        "url": "./assets/UI/btn-item.png"
+      },
+      {
+        "name": "btn-skill.png",
+        "relPath": "UI/btn-skill.png",
+        "url": "./assets/UI/btn-skill.png"
+      },
+      {
+        "name": "player-display-frame.png",
+        "relPath": "UI/player-display-frame.png",
+        "url": "./assets/UI/player-display-frame.png"
+      }
+    ]
+  }
+}

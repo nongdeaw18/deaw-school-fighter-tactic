@@ -1,0 +1,1158 @@
+{
+  "actors": {
+    "width": 2048,
+    "height": 1152,
+    "parts": [
+      {
+        "name": "characters/roster.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 1152,
+        "sha": "0756065bb05b7a0d76180efc74fcd6d1bb39581232d3d157966a7f1f341315eb"
+      }
+    ]
+  },
+  "teachers": {
+    "width": 2048,
+    "height": 1152,
+    "parts": [
+      {
+        "name": "teachers/roster.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 1152,
+        "sha": "469537c6f7419dc708f5f40bd36fec5060a4cf792b55471933cd0539a33254d0"
+      }
+    ]
+  },
+  "enemy": {
+    "width": 2048,
+    "height": 1152,
+    "parts": [
+      {
+        "name": "monsters/roster.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 1152,
+        "sha": "3c49995c989350a45ca03b9eeba6c30696e57f1974c140f589808f969301287e"
+      }
+    ]
+  },
+  "logo": {
+    "width": 2048,
+    "height": 1152,
+    "parts": [
+      {
+        "name": "ui/logo.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 1152,
+        "sha": "f29bdcd7930cecf13ec7d5de5ef2dc3a3115998d6fa9fe771fb291cf82360424"
+      }
+    ]
+  },
+  "walk": {
+    "width": 1536,
+    "height": 1024,
+    "parts": [
+      {
+        "name": "characters/guardian/walk.png",
+        "x": 0,
+        "y": 0,
+        "w": 1536,
+        "h": 256,
+        "sha": "4028ca7607a40739c72799a309b1788330abc902576b129afb036ff83d203f03"
+      },
+      {
+        "name": "characters/fighter/walk.png",
+        "x": 0,
+        "y": 256,
+        "w": 1536,
+        "h": 256,
+        "sha": "2359bd9ea7741f1c14e99ffe2c5dadd0f4325d7b08633895122b5f698d8959fe"
+      },
+      {
+        "name": "characters/archer/walk.png",
+        "x": 0,
+        "y": 512,
+        "w": 1536,
+        "h": 256,
+        "sha": "f20c2bccd9bfcb056d1a1a32d8d19bbccc39b68a77f46ae9588ea78d351d5b06"
+      },
+      {
+        "name": "characters/tank/walk.png",
+        "x": 0,
+        "y": 768,
+        "w": 1536,
+        "h": 256,
+        "sha": "2f4fcddf6744d557a0884e1527934b2e78e1762a8be4e84660ca29f85490e81d"
+      }
+    ]
+  },
+  "run": {
+    "width": 1536,
+    "height": 1024,
+    "parts": [
+      {
+        "name": "characters/guardian/run.png",
+        "x": 0,
+        "y": 0,
+        "w": 1536,
+        "h": 256,
+        "sha": "43804a9441eb2175ad84b66e25ddc7104a1fb98382f75a94360b9b158e690684"
+      },
+      {
+        "name": "characters/fighter/run-reserve.png",
+        "x": 0,
+        "y": 256,
+        "w": 1536,
+        "h": 256,
+        "sha": "3f3238b3e3d25a39b956fdd6212a792d326b420e9624ecac70a7135bebf8be80"
+      },
+      {
+        "name": "characters/archer/run.png",
+        "x": 0,
+        "y": 512,
+        "w": 1536,
+        "h": 256,
+        "sha": "1ea3a78ed4d9fa383836f0554d7c327cfbf8a359e2466595428ab54000e71887"
+      },
+      {
+        "name": "characters/tank/run.png",
+        "x": 0,
+        "y": 768,
+        "w": 1536,
+        "h": 256,
+        "sha": "a4063a3a0d4c64987b7035d89b67358ce5c7fb0b536b545fc8f3cde5187adb2f"
+      }
+    ]
+  },
+  "uiwood": {
+    "width": 934,
+    "height": 536,
+    "parts": [
+      {
+        "name": "ui/wood.webp",
+        "x": 0,
+        "y": 0,
+        "w": 934,
+        "h": 536,
+        "sha": "dbf18440a08cc6ea29ca5fa4fbbf79e2d75ca37fe5b904f8f1f6751a62146802"
+      }
+    ]
+  },
+  "uibanner": {
+    "width": 936,
+    "height": 188,
+    "parts": [
+      {
+        "name": "ui/banner.webp",
+        "x": 0,
+        "y": 0,
+        "w": 936,
+        "h": 188,
+        "sha": "2b8749b00b7f2549edb01b70575d4f1cf35daddb3ab2764c3f23ac2a67b3df07"
+      }
+    ]
+  },
+  "uigold": {
+    "width": 444,
+    "height": 162,
+    "parts": [
+      {
+        "name": "ui/gold.webp",
+        "x": 0,
+        "y": 0,
+        "w": 444,
+        "h": 162,
+        "sha": "eba6337344d38de28ffa01d8fce006cb2e87aa9ca07553f4f7f3589abc528dfd"
+      }
+    ]
+  },
+  "uigreen": {
+    "width": 449,
+    "height": 162,
+    "parts": [
+      {
+        "name": "ui/green.webp",
+        "x": 0,
+        "y": 0,
+        "w": 449,
+        "h": 162,
+        "sha": "bd47beeb82398223d39c58fc11637611d0398f75e9b40f142b624ea516800641"
+      }
+    ]
+  },
+  "uibrown": {
+    "width": 471,
+    "height": 145,
+    "parts": [
+      {
+        "name": "ui/brown.webp",
+        "x": 0,
+        "y": 0,
+        "w": 471,
+        "h": 145,
+        "sha": "427758bff633841332afa05080f544d19b23757af6198c3158d7aa3ba1de5b4f"
+      }
+    ]
+  },
+  "uijoy": {
+    "width": 298,
+    "height": 296,
+    "parts": [
+      {
+        "name": "ui/joy.webp",
+        "x": 0,
+        "y": 0,
+        "w": 298,
+        "h": 296,
+        "sha": "2d1a5b7722e8e18f1c0a87172d26f755e97ea69c1e27a1a63632a4c78510658b"
+      }
+    ]
+  },
+  "uithumb": {
+    "width": 163,
+    "height": 170,
+    "parts": [
+      {
+        "name": "ui/thumb.webp",
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 170,
+        "sha": "5b9cb09fb55c9445878afdaefef690e9dccdce1cc3656a8adad6d10931daac5e"
+      }
+    ]
+  },
+  "uiattack": {
+    "width": 200,
+    "height": 202,
+    "parts": [
+      {
+        "name": "ui/attack.webp",
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 202,
+        "sha": "03543d8d56c0f6cce1a7a4579cff444dd073085055cf9eb7ff3fca810a0dd6e4"
+      }
+    ]
+  },
+  "uistand": {
+    "width": 168,
+    "height": 166,
+    "parts": [
+      {
+        "name": "ui/stand.webp",
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 166,
+        "sha": "28365c411684732d076fc43558e40025f968c7fb48b58cde0821da6bd66b01cc"
+      }
+    ]
+  },
+  "uijump": {
+    "width": 159,
+    "height": 157,
+    "parts": [
+      {
+        "name": "ui/jump.webp",
+        "x": 0,
+        "y": 0,
+        "w": 159,
+        "h": 157,
+        "sha": "b41f0f94c2ba95d7dd49fe1ba56e5c716e0b93c6ebc1c3bcfe5a736305fed663"
+      }
+    ]
+  },
+  "uig0": {
+    "width": 205,
+    "height": 206,
+    "parts": [
+      {
+        "name": "ui/g0.webp",
+        "x": 0,
+        "y": 0,
+        "w": 205,
+        "h": 206,
+        "sha": "5123391afd259db4b54359298ccbf092b69ffc6889335bc6c9644219a5fa57df"
+      }
+    ]
+  },
+  "uig1": {
+    "width": 207,
+    "height": 206,
+    "parts": [
+      {
+        "name": "ui/g1.webp",
+        "x": 0,
+        "y": 0,
+        "w": 207,
+        "h": 206,
+        "sha": "5bfc9787d05aadbc403d94f7df856eeb596c5be617bd5f7da23d3ea40937351d"
+      }
+    ]
+  },
+  "uig2": {
+    "width": 210,
+    "height": 209,
+    "parts": [
+      {
+        "name": "ui/g2.webp",
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 209,
+        "sha": "fb1d6ae691334c5c3d73dd46ea2886652e178474b203fe37c876acd58e0f4df9"
+      }
+    ]
+  },
+  "uig3": {
+    "width": 245,
+    "height": 255,
+    "parts": [
+      {
+        "name": "ui/g3.webp",
+        "x": 0,
+        "y": 0,
+        "w": 245,
+        "h": 255,
+        "sha": "6e510f608dd207ae3175b16e6c4e560a26972249b92295e28ac0e3df15c418c2"
+      }
+    ]
+  },
+  "wbroom": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/broom.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "37bb98f076f5f9fac3ee17473982b45d64c9e3e70587b956f09ce78d27025a47"
+      }
+    ]
+  },
+  "wruler": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/ruler.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "5bd98e0ed54bfc2d8d217954f86b190f4025a371bbc66cd1f756309c81c7d2ad"
+      }
+    ]
+  },
+  "wcane": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/cane.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "fc7661aace69ce1c7fc6ba19ed3ef6dc7ba1776f9e5452af86e23a01602effcc"
+      }
+    ]
+  },
+  "wbaseball": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/baseball.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "69e042a5cab6d2883ecd2b3e68f8a3f456a24bdac6d533754ed0be7cd040b152"
+      }
+    ]
+  },
+  "wsling": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/sling.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "c331a68cbb5abd74c6fe55f2b65137971e785c07d4b07a857ad8076691fbfd44"
+      }
+    ]
+  },
+  "wbow": {
+    "width": 186,
+    "height": 142,
+    "parts": [
+      {
+        "name": "weapons/bow.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 142,
+        "sha": "c7f3626c94d70c24c87c598160ef25662631d9054235ca33a13cda83505d6712"
+      }
+    ]
+  },
+  "wlid": {
+    "width": 186,
+    "height": 125,
+    "parts": [
+      {
+        "name": "weapons/lid.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 125,
+        "sha": "b17d9125fc0aa10743faea305fec32b9c2bb6ac24b3dd1208b2de6ff3a86bddc"
+      }
+    ]
+  },
+  "wbag-shield": {
+    "width": 186,
+    "height": 125,
+    "parts": [
+      {
+        "name": "weapons/bag-shield.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 125,
+        "sha": "5cdf03292947f7944bb07e220d6a49e6f2978aea37cddd8762e524a9dffa911f"
+      }
+    ]
+  },
+  "wfolder": {
+    "width": 186,
+    "height": 125,
+    "parts": [
+      {
+        "name": "weapons/folder.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 125,
+        "sha": "7f99bfb48149236c3d42b723e48bc0477d33d1638b2a03211d173c9c0e817f30"
+      }
+    ]
+  },
+  "wstudy": {
+    "width": 186,
+    "height": 156,
+    "parts": [
+      {
+        "name": "weapons/study.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 156,
+        "sha": "9705582ac50c8ed0fdf84369e4dcd63395d27c8747dcb84871937d0cf9ba173e"
+      }
+    ]
+  },
+  "wexam": {
+    "width": 186,
+    "height": 156,
+    "parts": [
+      {
+        "name": "weapons/exam.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 156,
+        "sha": "e5c4124a6fc4a387e3f15cdf31f17dde8abb442ed6bc46d3b2461550fa4f484d"
+      }
+    ]
+  },
+  "wcertificate": {
+    "width": 186,
+    "height": 156,
+    "parts": [
+      {
+        "name": "weapons/certificate.webp",
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 156,
+        "sha": "075ade7b8e137a9153e671cb9338bf064906faa96a21666941822c8d4505fda7"
+      }
+    ]
+  },
+  "yard": {
+    "width": 2048,
+    "height": 1152,
+    "parts": [
+      {
+        "name": "maps/yard.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 1152,
+        "sha": "271032af9bee4d541b7829863f5b6bfacee6784364a43804d82b99d7cd6cb5bf"
+      }
+    ]
+  },
+  "duel": {
+    "width": 589,
+    "height": 271,
+    "parts": [
+      {
+        "name": "ui/duel.webp",
+        "x": 0,
+        "y": 0,
+        "w": 589,
+        "h": 271,
+        "sha": "e276fe26ae8810a2bfcd4b522dfd1b643efdcf48babf1f72ad4ab0f256ad4e51"
+      }
+    ]
+  },
+  "locked": {
+    "width": 581,
+    "height": 271,
+    "parts": [
+      {
+        "name": "ui/locked.webp",
+        "x": 0,
+        "y": 0,
+        "w": 581,
+        "h": 271,
+        "sha": "a7b281224d0cb7cc7dad6c810fe46464117720a3a68db2b2164e335d71e01305"
+      }
+    ]
+  },
+  "iconbag": {
+    "width": 172,
+    "height": 156,
+    "parts": [
+      {
+        "name": "items/bag.webp",
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 156,
+        "sha": "a7b1fe439f69651d1da9cc4875fc2b743dc734785055fa0c3e3767a25b741c16"
+      }
+    ]
+  },
+  "iconwings": {
+    "width": 172,
+    "height": 156,
+    "parts": [
+      {
+        "name": "items/wings.webp",
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 156,
+        "sha": "fb752552bdc9b632e376213daf23c3c4983f9f8d6486745a37bba3d8171b2a25"
+      }
+    ]
+  },
+  "iconmaster": {
+    "width": 172,
+    "height": 156,
+    "parts": [
+      {
+        "name": "items/master.webp",
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 156,
+        "sha": "e2a78fcfb55cf0718d110f57b4f98c5d0a1a4b6cc5900faa31fdb302aeba4bd3"
+      }
+    ]
+  },
+  "iconjuice": {
+    "width": 172,
+    "height": 156,
+    "parts": [
+      {
+        "name": "items/juice.webp",
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 156,
+        "sha": "4c6d117f7be987086f5e72e99170542a939add2869d5c3a0b05a17d430414048"
+      }
+    ]
+  },
+  "iconbook": {
+    "width": 172,
+    "height": 156,
+    "parts": [
+      {
+        "name": "items/book.webp",
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 156,
+        "sha": "290a81b7794e75a744f38103e464c28a2224ae01fc2fa337b7f482587002bf1e"
+      }
+    ]
+  },
+  "teachA": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "teachers/thai.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "59ae713563c75e14514887512e8231dd03214f8cd8d26f0e66b92d9d340776c1"
+      },
+      {
+        "name": "teachers/math.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "2eee1effa6fffb8b4c5aba840e7f48e71618122421ce766928870b2f3ee311ad"
+      },
+      {
+        "name": "teachers/science.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "0b4f0d157ffb37c5755862b844867294afb6303451ac866dced863ee455285c8"
+      }
+    ]
+  },
+  "teachB": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "teachers/social.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "b808fb8e3d23ea36cf8b5ecbb960a1a2a009558dcb893bf210845a00c92aac7b"
+      },
+      {
+        "name": "teachers/pe.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "4de3887933284b74eb65e67bcc5fa9cf43af5a54fb0b3dc1707c98b04fd50b2e"
+      },
+      {
+        "name": "teachers/art.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "e5bae1d74fb71a71e34be9fbc591c696ab203f4b3ee58f486244f60e85137cbc"
+      }
+    ]
+  },
+  "teachC": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "teachers/computer.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "21f6864c05ce4b319ef8110d308e5d579078866065c0d0b0c5dfb1cbd8fe672d"
+      },
+      {
+        "name": "teachers/language.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "8c8c54f89567a1ee4ef04d4f616d90d7f9642edb57aed59c6d80f2a1808a723f"
+      },
+      {
+        "name": "teachers/agriculture.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "e115e031badaba7dbf722a8636cf1b0e4a33e80ceded2dfbbb2fdd65adf10529"
+      }
+    ]
+  },
+  "idle": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "characters/guardian/idle-fall.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "47b08b6deb887aaa416d2ac8ecdafc354488673b79bbd7ccb87f8fdc71dc3356"
+      },
+      {
+        "name": "characters/archer/idle-fall.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "c10b8d29e69f3240d74563039ad8c7199a112324aef8e9b74e524764a62db535"
+      },
+      {
+        "name": "characters/tank/idle-fall.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "5e618d871f03948c3c2c877cca6765e77fa8ee6ea9f7d0379f0241bfc6eebcfb"
+      }
+    ]
+  },
+  "poses": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "characters/guardian/actions.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "979cc26eaab67298a3d109969451527976ca96ae8e9410daaf8bf9a0595f2998"
+      },
+      {
+        "name": "characters/archer/actions.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "f47542bc1f8d89a6d50248e6411b85457e99b92249bf2180cecac927c64ae872"
+      },
+      {
+        "name": "characters/tank/actions.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "64667e942731794529cb70bb933d92385224658a937bfa9e2f9e49d83020da48"
+      }
+    ]
+  },
+  "fighter": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "characters/fighter/idle.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "53e26cb09c045d3ebf512157a00c0157440bfeb95bd15775cea00ef42191abc4"
+      },
+      {
+        "name": "characters/fighter/run-legacy.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "193e6de089d6169c8bd4153c66cf4000750bb1adeb1fbe473f8edaede43c3344"
+      },
+      {
+        "name": "characters/fighter/charge-hit.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "d1b7f0cc5e1cc320e9ed1a7023baa5436ef67441b1538ee3167be17e0fa52b32"
+      }
+    ]
+  },
+  "devil": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "bosses/purple-teacher/idle.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "f5993bbab4b4179c84309002f815a3b44b5351dbe0a1d1ac37048dc7c202f641"
+      },
+      {
+        "name": "bosses/purple-teacher/run.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "2efa03e87be36c3860eda069d0eac73c6b4e8e5a3a2b865cb8a2fd9460f54b6c"
+      },
+      {
+        "name": "bosses/purple-teacher/cast-hit.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "6b5171add38375d65c34d8147d04b9746e6e7b144b9a510952c907c751ac1e8f"
+      }
+    ]
+  },
+  "mob": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "monsters/mob-01.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "b4f817d83ea8185a89d4cb0c221aeebdc6646be39380455ab616961ba6dbcd76"
+      },
+      {
+        "name": "monsters/mob-02.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "1a4ebe8d8f054dc522ed486498aa9a724aaecace5c20ec618c227e2eadd4fbda"
+      },
+      {
+        "name": "monsters/mob-03.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "5671dcf9da90a09278d758a68be611a3f70cf1a0c3ff2888e322618ec34e0821"
+      }
+    ]
+  },
+  "skills": {
+    "width": 1200,
+    "height": 1200,
+    "parts": [
+      {
+        "name": "effects/slash.png",
+        "x": 0,
+        "y": 0,
+        "w": 1200,
+        "h": 300,
+        "sha": "32586d433e6f2439ed91ace269665307ff86297e76388f3ef3555aa8dd4c42fc"
+      },
+      {
+        "name": "effects/vines.png",
+        "x": 0,
+        "y": 300,
+        "w": 1200,
+        "h": 300,
+        "sha": "232f887d9fd91a055322e1d1f2d26e5bf7e3249bbb4c05d6c2964e0a4a83a7a4"
+      },
+      {
+        "name": "effects/rainbow.png",
+        "x": 0,
+        "y": 600,
+        "w": 1200,
+        "h": 300,
+        "sha": "dbbbf1f818f18635d693f803d7dbf086f65b8a2121f60a6eb4a9449c18937ba4"
+      },
+      {
+        "name": "effects/fireball.png",
+        "x": 0,
+        "y": 900,
+        "w": 1200,
+        "h": 300,
+        "sha": "09f0cc29aeb362bbc03081fdc85bdaa85388fe32211a3c2df9f51846721ff0b4"
+      }
+    ]
+  },
+  "skillsB": {
+    "width": 1200,
+    "height": 1200,
+    "parts": [
+      {
+        "name": "effects/circuit.png",
+        "x": 0,
+        "y": 0,
+        "w": 1200,
+        "h": 300,
+        "sha": "e374713929bd6bdba6b770eda9ac88214d7261ad679b45b87094922e1c031939"
+      },
+      {
+        "name": "effects/shot.png",
+        "x": 0,
+        "y": 300,
+        "w": 1200,
+        "h": 300,
+        "sha": "7060eca9d769bacee39aa093d1540c2b61feaa77a5614291e8dedb706e5628c0"
+      },
+      {
+        "name": "effects/magic.png",
+        "x": 0,
+        "y": 600,
+        "w": 1200,
+        "h": 300,
+        "sha": "dd20f1960593c0754787994093d4fb42e3f3284c86ff7a04523294a1b49dcb86"
+      },
+      {
+        "name": "effects/impact.png",
+        "x": 0,
+        "y": 900,
+        "w": 1200,
+        "h": 300,
+        "sha": "5359a290f424c0545353fcb1d7849333da0be8830f34d41255d3bfc8e283d202"
+      }
+    ]
+  },
+  "more": {
+    "width": 1200,
+    "height": 900,
+    "parts": [
+      {
+        "name": "effects/letters.png",
+        "x": 0,
+        "y": 0,
+        "w": 1200,
+        "h": 300,
+        "sha": "9f7f041b0f3533224c621a1b0ec79287a148bb422328dd3e9daa53ca94506d11"
+      },
+      {
+        "name": "effects/math.png",
+        "x": 0,
+        "y": 300,
+        "w": 1200,
+        "h": 300,
+        "sha": "639ad28831d5f8fb054fd8f1dc1ca997e2249079e452abc06afd4e5b9b1e47f6"
+      },
+      {
+        "name": "effects/science.png",
+        "x": 0,
+        "y": 600,
+        "w": 1200,
+        "h": 300,
+        "sha": "27e3cc4a3ad27c582d8b95adb2284a5eb3312cfd8dba3e4c03fda2ddddce1e87"
+      }
+    ]
+  },
+  "gear": {
+    "width": 1200,
+    "height": 900,
+    "parts": [
+      {
+        "name": "items/gear/01.png",
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 300,
+        "sha": "14127e6ad212840b15a90b4e85918b41ae573502c54c4bb63cb69262a099c2ff"
+      },
+      {
+        "name": "items/gear/02.png",
+        "x": 300,
+        "y": 0,
+        "w": 300,
+        "h": 300,
+        "sha": "c144a633ce91a3a09579939fc7cbe304c93fa7635b5b97a86613d1c6418b4b6e"
+      },
+      {
+        "name": "items/gear/03.png",
+        "x": 600,
+        "y": 0,
+        "w": 300,
+        "h": 300,
+        "sha": "d3f65cad47d6c6f25e0445071c04079a9d3f0f55d6591825f6514bd7878c197c"
+      },
+      {
+        "name": "items/gear/04.png",
+        "x": 900,
+        "y": 0,
+        "w": 300,
+        "h": 300,
+        "sha": "b46b934d77783e88c59d998c2cafccbd2d51c22ebf33786e1f0df84537dc9de0"
+      },
+      {
+        "name": "items/gear/05.png",
+        "x": 0,
+        "y": 300,
+        "w": 300,
+        "h": 300,
+        "sha": "445c2b0084c3363db1adff123ea1989ec978aaba5c7a34af2f5bba97fc2a6c83"
+      },
+      {
+        "name": "items/gear/06.png",
+        "x": 300,
+        "y": 300,
+        "w": 300,
+        "h": 300,
+        "sha": "ce9e24725f2e1a27da739506d9db406237330060ebfc04db15d2d67236ee33fb"
+      },
+      {
+        "name": "items/gear/07.png",
+        "x": 600,
+        "y": 300,
+        "w": 300,
+        "h": 300,
+        "sha": "411a0a9098902773019593367e04656d09c8313d6d7a39759924a825c4f6fd7a"
+      },
+      {
+        "name": "items/gear/08.png",
+        "x": 900,
+        "y": 300,
+        "w": 300,
+        "h": 300,
+        "sha": "d719ae05bc53634ac7bd59ad1ba8dfb9b549ec748bab1931e527313c22df2e83"
+      },
+      {
+        "name": "items/gear/09.png",
+        "x": 0,
+        "y": 600,
+        "w": 300,
+        "h": 300,
+        "sha": "2ef926152e1b9a13e34db06ee6774c99af79ae62365150d27b6999958b80bb2b"
+      },
+      {
+        "name": "items/gear/10.png",
+        "x": 300,
+        "y": 600,
+        "w": 300,
+        "h": 300,
+        "sha": "892d3f91f177a1a50b6f1f65f91cc4fe2a7064a4add4771d201cc82008592580"
+      },
+      {
+        "name": "items/gear/11.png",
+        "x": 600,
+        "y": 600,
+        "w": 300,
+        "h": 300,
+        "sha": "c5ead5572a3d4d1d984ce8b52c04d9346a5082eb9916a18146aa7f7da4f670e3"
+      },
+      {
+        "name": "items/gear/12.png",
+        "x": 900,
+        "y": 600,
+        "w": 300,
+        "h": 300,
+        "sha": "c1579b162c6aacba246cd3fda6aec28e21b31b3e34dc86ca7154f429ea770466"
+      }
+    ]
+  },
+  "classroom": {
+    "width": 832,
+    "height": 466,
+    "parts": [
+      {
+        "name": "maps/classroom.webp",
+        "x": 0,
+        "y": 0,
+        "w": 832,
+        "h": 466,
+        "sha": "925590f07e97884a55efe7290617b5c7b71787af7df83bf347239de2a0c357d2"
+      }
+    ]
+  },
+  "library": {
+    "width": 832,
+    "height": 466,
+    "parts": [
+      {
+        "name": "maps/library.webp",
+        "x": 0,
+        "y": 0,
+        "w": 832,
+        "h": 466,
+        "sha": "6c79040c17650d678f99e33d22c5c1cef67d31184e41edcb6558242eea3f7933"
+      }
+    ]
+  },
+  "canteen": {
+    "width": 832,
+    "height": 466,
+    "parts": [
+      {
+        "name": "maps/canteen.webp",
+        "x": 0,
+        "y": 0,
+        "w": 832,
+        "h": 466,
+        "sha": "705247299b9a83b45f0c1b430a561dbc04d3c0821ae20eb77371d6dcad0f804b"
+      }
+    ]
+  },
+  "basketball": {
+    "width": 832,
+    "height": 466,
+    "parts": [
+      {
+        "name": "maps/basketball.webp",
+        "x": 0,
+        "y": 0,
+        "w": 832,
+        "h": 466,
+        "sha": "2f784d25e7a0635c1fe22b4c4459ab2e20f648dc54d13d1c8304218cef05190f"
+      }
+    ]
+  },
+  "roof": {
+    "width": 1672,
+    "height": 941,
+    "parts": [
+      {
+        "name": "maps/roof.webp",
+        "x": 0,
+        "y": 0,
+        "w": 1672,
+        "h": 941,
+        "sha": "a9527c02029bd9f2e07bc109e93f4da5350741637c2c0a720a30aaceb31b0662"
+      }
+    ]
+  },
+  "extra": {
+    "width": 1024,
+    "height": 768,
+    "parts": [
+      {
+        "name": "characters/fighter/run.png",
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 256,
+        "sha": "bbf9ac99d90c4cd067a991f6134bf8904da28a489be63a123e3649d73b427a6b"
+      },
+      {
+        "name": "characters/fighter/attack.png",
+        "x": 0,
+        "y": 256,
+        "w": 1024,
+        "h": 256,
+        "sha": "a98373e452a7707e56af94e9ff222ed1eac63a9555f3f86f21b027c323f6d06b"
+      },
+      {
+        "name": "characters/fighter/jump-fall.png",
+        "x": 0,
+        "y": 512,
+        "w": 1024,
+        "h": 256,
+        "sha": "0e42d60ecb173c544fb8e55b822cf6693d3f45c1cea3cbdab81a0917e14ce51c"
+      }
+    ]
+  }
+}
