@@ -1098,6 +1098,45 @@
           text-align: center; padding: 24px; gap: 10px;
         }
       }
+
+      /* Mobile Landscape (short viewport height <= 520px) — keeps EVERYTHING visible & tappable */
+      @media (max-height: 520px) {
+        .login-overlay { gap: 4px; padding: 4px 10px; }
+        .login-logo-img { height: clamp(38px, 16vh, 64px); max-width: 34vw; }
+        .login-split { max-height: 82% !important; height: 78%; gap: 8px; }
+        .login-box, .login-leaderboard { padding: 8px 10px !important; }
+        .login-card-inner {
+          justify-content: space-between !important;
+          gap: 3px !important;
+          padding: 5px 7px !important;
+          overflow-y: auto !important;
+        }
+        .login-avatar-row { gap: 6px !important; }
+        .login-avatar-preview { width: 32px !important; height: 32px !important; }
+        .login-upload-lbl.ui13-btn { width: 112px !important; height: 28px !important; min-height: 28px !important; }
+        .login-box input {
+          height: 24px !important; min-height: 24px !important;
+          padding: 2px 8px !important; font-size: 11px !important;
+          margin-top: 0 !important;
+        }
+        .mode-pick-row { gap: 6px !important; }
+        .login-play-btn.ui13-btn, .mode-pick-btn.ui13-btn {
+          height: 30px !important; min-height: 30px !important;
+        }
+        .login-lb-head h2 { font-size: 11px !important; white-space: nowrap; }
+        .login-lb-head span { font-size: 9px !important; white-space: nowrap; }
+        .login-lb-tabs { gap: 3px !important; }
+        .login-lb-tabs .ui13-btn { height: 24px !important; min-height: 24px !important; }
+        .login-lb-list { max-height: none !important; flex: 1 !important; padding: 3px !important; gap: 3px !important; }
+        .login-lb-list > div { padding: 3px 6px !important; gap: 5px !important; }
+        .login-lb-list img { width: 20px !important; height: 20px !important; }
+        .login-fs-btn, .login-gear { width: 30px !important; height: 30px !important; top: 6px !important; }
+        .army-panel { padding: 20px 26px !important; }
+        .tac-hud-topright .ui20-exit { width: 92px !important; height: 32px !important; }
+        .tac-btn-endturn { min-width: 108px !important; height: 38px !important; }
+        .tac-pet-btn { min-width: 96px !important; height: 34px !important; bottom: 96px !important; }
+        .tac-btn-skill, .tac-btn-item { min-width: 78px !important; height: 30px !important; }
+      }
     </style>
   </head>
   <body>
