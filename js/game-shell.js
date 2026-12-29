@@ -683,6 +683,7 @@ function getCustomLookOverride(prefix) {
   const lk = (cfg?.looks || []).find((x) => x.id === lookId);
   if (!lk?.sprite) return null;
   const s = String(lk.sprite);
+  if (/junior-boy-custom\.png/i.test(s)) return null;
   const isDefault = s.includes(`/assets/characters/player/${prefix}%20idle.png`) || s.includes(`/assets/characters/player/${prefix} idle.png`);
   return !isDefault ? lk : null;
 }
